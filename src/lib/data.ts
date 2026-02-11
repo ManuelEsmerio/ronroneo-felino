@@ -1,4 +1,4 @@
-import { Cat, Heart, Gift, Share2, Handshake, DollarSign, Send, HeartHandshake, Home, MessageCircle, MousePointerSquare } from 'lucide-react';
+import { Cat, Heart, Gift, Share2, Handshake, DollarSign, Send, HeartHandshake, Home, MessageCircle, MousePointerClick } from 'lucide-react';
 
 export const navLinks = [
   { href: '#adopcion', label: 'Adoptar' },
@@ -47,7 +47,7 @@ export const cats: Cat[] = [
 ];
 
 export const adoptionSteps = [
-    { step: 1, title: 'Elige', description: 'Explora los perfiles de nuestros gatitos y enamórate de tu futuro compañero de vida.', icon: MousePointerSquare },
+    { step: 1, title: 'Elige', description: 'Explora los perfiles de nuestros gatitos y enamórate de tu futuro compañero de vida.', icon: MousePointerClick },
     { step: 2, title: 'Contacta', description: 'Envíanos un mensaje por WhatsApp o correo para iniciar el proceso y resolver tus dudas.', icon: MessageCircle },
     { step: 3, title: 'Formaliza', description: 'Agenda una visita para conocerlo. Si hay química, formaliza la adopción y llévalo a su nuevo hogar.', icon: HeartHandshake },
 ];
