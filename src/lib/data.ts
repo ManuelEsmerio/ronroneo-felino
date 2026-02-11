@@ -48,8 +48,8 @@ export const socialLinks = {
 };
 
 export const footerNavLinks = [
-    { href: '#', label: 'Voluntariado' },
-    { href: '#', label: 'Adoptar' },
-    { href: '#', label: 'Testimonios' },
-    { href: '#', label: 'Puntos de entrega' },
+    { href: '#voluntariado', label: 'Voluntariado' },
+    { href: '#adoptar', label: 'Adoptar' },
+    { href: '#testimonios', label: 'Testimonios' },
+    { href: '#puntos-de-entrega', label: 'Puntos de entrega' },
 ];
