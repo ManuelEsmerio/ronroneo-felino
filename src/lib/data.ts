@@ -127,3 +127,45 @@ export const blogPosts = [
     imageId: 'blog3',
   }
 ];
+
+export const volunteers = [
+  {
+    name: 'Ana Pérez',
+    role: 'Coordinadora de Adopciones',
+    imageId: 'volunteer1',
+  },
+  {
+    name: 'Carlos Gómez',
+    role: 'Rescatista y Cuidador',
+    imageId: 'volunteer2',
+  },
+  {
+    name: 'Luisa Fernández',
+    role: 'Logística y Eventos',
+    imageId: 'volunteer3',
+  },
+  {
+    name: 'Javier Rodríguez',
+    role: 'Redes Sociales',
+    imageId: 'volunteer4',
+  },
+];
+
+export const sponsors = [
+  {
+    name: 'Pet Food Inc.',
+    imageId: 'sponsor1',
+  },
+  {
+    name: 'Cat Toys Co.',
+    imageId: 'sponsor2',
+  },
+  {
+    name: 'Happy Paws Vet',
+    imageId: 'sponsor3',
+  },
+  {
+    name: 'The Meow Foundation',
+    imageId: 'sponsor4',
+  },
+];

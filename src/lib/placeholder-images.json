@@ -77,6 +77,60 @@
       "description": "A happy cat resting comfortably on a sofa in a home environment.",
       "imageUrl": "https://images.unsplash.com/photo-1592194991134-92e2c0a9e94e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGNhdHxlbnwwfHx8fDE3NzE1NjIxODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "happy cat"
+    },
+    {
+      "id": "volunteer1",
+      "description": "A happy volunteer holding a cat.",
+      "imageUrl": "https://images.unsplash.com/photo-1737985430767-df6836b5094c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2b2x1bnRlZXIlMjBjYXR8ZW58MHx8fHwxNzcwNzc3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "volunteer cat"
+    },
+    {
+      "id": "volunteer2",
+      "description": "A smiling volunteer petting a kitten.",
+      "imageUrl": "https://images.unsplash.com/photo-1687701798779-5fd39fcf65da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2b2x1bnRlZXIlMjBraXR0ZW58ZW58MHx8fHwxNzcwNzc3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "volunteer kitten"
+    },
+    {
+      "id": "volunteer3",
+      "description": "A volunteer cleaning a cat enclosure.",
+      "imageUrl": "https://images.unsplash.com/photo-1652811435057-6d4a610298ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2b2x1bnRlZXIlMjB3b3JraW5nfGVufDB8fHx8MTc3MDc3NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "volunteer working"
+    },
+    {
+      "id": "volunteer4",
+      "description": "A group of volunteers posing together.",
+      "imageUrl": "https://images.unsplash.com/photo-1764072970350-2ce4f354a483?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dm9sdW50ZWVycyUyMGdyb3VwfGVufDB8fHx8MTc3MDc2Njk5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "volunteers group"
+    },
+    {
+      "id": "sponsor1",
+      "description": "Logo for sponsor 'Pet Food Inc'.",
+      "imageUrl": "https://images.unsplash.com/photo-1562705121-e624542c7b9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tcGFueSUyMGxvZ298ZW58MHx8fHwxNzcwNzA1MTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "sponsor2",
+      "description": "Logo for sponsor 'Cat Toys Co'.",
+      "imageUrl": "https://images.unsplash.com/photo-1619551734325-81aaf323686c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NzA3MDUxNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "sponsor3",
+      "description": "Logo for sponsor 'Happy Paws Vet'.",
+      "imageUrl": "https://images.unsplash.com/photo-1562783912-21ad31ee2a83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NzA3MDUxNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "sponsor4",
+      "description": "Logo for sponsor 'The Meow Foundation'.",
+      "imageUrl": "https://images.unsplash.com/photo-1622465911368-72162f8da3e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3NzA3MDUxNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "about-hero",
+      "description": "A cat looking pensively out of a window.",
+      "imageUrl": "https://images.unsplash.com/photo-1613318624147-a28012083dea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXQlMjB3aW5kb3d8ZW58MHx8fHwxNzcwNzc0MTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat window"
     }
   ]
 }
