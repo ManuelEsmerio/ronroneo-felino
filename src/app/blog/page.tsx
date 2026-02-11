@@ -34,7 +34,7 @@ import { cn } from '@/lib/utils';
 import BlogModal from '../(sections)/blog-modal';
 import { Progress } from '@/components/ui/progress';
 
-type Category = 'Todas' | 'Finales Felices' | 'Consejos de Salud' | 'Transparencia';
+type Category = 'Todas' | 'Finales Felices' | 'Consejos de Salud';
 
 export default function BlogPage() {
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
@@ -52,10 +52,11 @@ export default function BlogPage() {
   const otherPosts = blogPosts.filter(
     (post) =>
       !post.featured &&
+      post.category !== 'Transparencia' &&
       (activeCategory === 'Todas' || post.category === activeCategory)
   );
 
-  const categories: Category[] = ['Todas', 'Finales Felices', 'Consejos de Salud', 'Transparencia'];
+  const categories: Category[] = ['Todas', 'Finales Felices', 'Consejos de Salud'];
 
   const featuredImage = PlaceHolderImages.find(
     (img) => img.id === featuredPost?.imageId
@@ -211,51 +212,6 @@ export default function BlogPage() {
 function BlogCard({ post }: { post: BlogPost }) {
   const postImage = PlaceHolderImages.find((img) => img.id === post.imageId);
 
-  if (post.category === 'Transparencia' && post.id === 'reporte-impacto') {
-    return (
-      <Card className="masonry-item group bg-primary/5 rounded-xl border-primary/5 hover:border-primary/20 hover:shadow-2xl transition-all duration-300 p-8 cursor-pointer">
-        <CardHeader className="p-0">
-          <span className="px-3 py-1 rounded-full bg-slate-900 text-white text-[10px] font-bold uppercase mb-4 inline-block self-start">
-            Transparencia
-          </span>
-          <h3 className="text-2xl font-extrabold mb-4">{post.title}</h3>
-        </CardHeader>
-        <CardContent className="p-0">
-          <div className="space-y-4 mb-6">
-            <div className="flex justify-between items-center text-sm">
-              <span className="text-slate-500">Gatos Rescatados</span>
-              <span className="font-bold text-primary">24</span>
-            </div>
-            <Progress value={70} className="h-1.5" />
-            <div className="flex justify-between items-center text-sm">
-              <span className="text-slate-500">Fondos Recaudados</span>
-              <span className="font-bold text-primary">$4,250</span>
-            </div>
-          </div>
-          <p className="inline-block text-xs font-bold uppercase tracking-widest text-slate-900 dark:text-white border-b-2 border-primary pb-1">
-            Ver desglose completo
-          </p>
-        </CardContent>
-      </Card>
-    );
-  }
-  
-  if (post.id === 'donde-van-donaciones') {
-    return (
-       <Card className="masonry-item group bg-primary rounded-xl shadow-xl p-8 text-white relative overflow-hidden cursor-pointer">
-         <Mail className="absolute -bottom-4 -right-4 h-24 w-24 opacity-10" />
-         <span className="px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-[10px] font-bold uppercase mb-4 inline-block">Transparencia</span>
-         <h3 className="text-2xl font-extrabold mb-4 leading-tight">{post.title}</h3>
-         <p className="text-white/90 text-sm mb-6 leading-relaxed">
-           {post.excerpt}
-         </p>
-         <Button className="bg-white text-primary font-bold text-sm shadow-lg hover:bg-slate-50 transition-colors">
-           Ver Reportes Anuales
-         </Button>
-       </Card>
-    )
-  }
-
   return (
     <Card className="masonry-item group bg-white dark:bg-white/5 rounded-xl overflow-hidden border border-primary/5 hover:border-primary/20 hover:shadow-2xl transition-all duration-300 cursor-pointer">
       <CardHeader className="p-0">
@@ -301,4 +257,3 @@ function BlogCard({ post }: { post: BlogPost }) {
     </Card>
   );
 }
-
