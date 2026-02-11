@@ -7,7 +7,16 @@ import { useTheme } from "next-themes"
 import { Button } from "@/components/ui/button"
 
 export function ThemeToggle() {
+  const [mounted, setMounted] = React.useState(false)
   const { theme, setTheme } = useTheme()
+
+  // After mounting, we have access to the theme
+  React.useEffect(() => setMounted(true), [])
+
+  if (!mounted) {
+    // To prevent layout shift, render a placeholder
+    return <Button variant="ghost" size="icon" disabled />
+  }
 
   return (
     <Button
