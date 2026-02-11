@@ -79,28 +79,28 @@
       "imageHint": "happy cat"
     },
     {
-      "id": "volunteer1",
-      "description": "A happy volunteer holding a cat.",
-      "imageUrl": "https://images.unsplash.com/photo-1737985430767-df6836b5094c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2b2x1bnRlZXIlMjBjYXR8ZW58MHx8fHwxNzcwNzc3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "volunteer cat"
+      "id": "volunteer-ana",
+      "description": "Portrait of Ana Pérez",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDMizm2OXbpn4pWYGL7AUHP804RYm014xPW5jecnnnDylDOxV6JI3hNQ8SGs5GuTstFiUUc6oYAbJJrj629VlaNscdFETvh3_HiCrzpBamW-mgbifC-H7IjMGlGLZ_6OtZ5QiUNyypdBZO9WCOUBA2BxsCIqBEahnjkmxSDr3K3-P4Zgin-1lnTL8UFjHtRze5MB7SfkLWbdHKPKIhCKkUwF5i8mRxFsN9DijYy1oUUPI_7OzfW1wD-cvYwajJ8V0pNuEgwzw3Y9A",
+      "imageHint": "woman portrait"
     },
     {
-      "id": "volunteer2",
-      "description": "A smiling volunteer petting a kitten.",
-      "imageUrl": "https://images.unsplash.com/photo-1687701798779-5fd39fcf65da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2b2x1bnRlZXIlMjBraXR0ZW58ZW58MHx8fHwxNzcwNzc3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "volunteer kitten"
+      "id": "volunteer-carlos",
+      "description": "Portrait of Carlos Gómez",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAx5KSVoZlT8wsahyHcSm4XsgMu0PfvObZAFl1liT0itO1mHE9Y3Yt_UN2D0Hl_DRvzxWlQVonLJwToOpvyWyBv3zUgUybtfKxX1pBF60jcsslx6xuZAwWFYfYuUFFN20zLVjGDgHK-j_CDkhU4JXDK9D4_IGp4k8sOyZog-jlIjuvcFXRL3kymp2kQVp05KlfNlKm3oZaNncfJA2AuxpdYM9k3T2RD56e8iMoWvKXiDKSbW4uvo0PUDYzOhCsURHpvPLHy_vWsNg",
+      "imageHint": "man portrait"
     },
     {
-      "id": "volunteer3",
-      "description": "A volunteer cleaning a cat enclosure.",
-      "imageUrl": "https://images.unsplash.com/photo-1652811435057-6d4a610298ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2b2x1bnRlZXIlMjB3b3JraW5nfGVufDB8fHx8MTc3MDc3NzI3MXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "volunteer working"
+      "id": "volunteer-luisa",
+      "description": "Portrait of Luisa Fernández",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD0teyKtU-T650ZihkES79no3A4U7wrSsFVtvEAVHminHz_vfh3hsQBS1Ujg03MrRC9uFShfDBtUq7FjnbNRcFTJX1ddb4QjL2SCUQPP7BmCZ3vgYxVp6JOsdyTxs1a8Ihj8GURhPx4Rgil9EALm-YsksbvJ0UnEJmnn-dn9RIOS4fEkCrB2G2NmjIYi8D3D0qARjc_14Jd2IZq3lIvE5Q9VcjWBK0xLCvliD2jo-aIyR04ZXEPZFIEZEOvWQclNYurPXPnodetBw",
+      "imageHint": "woman portrait"
     },
     {
-      "id": "volunteer4",
-      "description": "A group of volunteers posing together.",
-      "imageUrl": "https://images.unsplash.com/photo-1764072970350-2ce4f354a483?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dm9sdW50ZWVycyUyMGdyb3VwfGVufDB8fHx8MTc3MDc2Njk5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "volunteers group"
+      "id": "volunteer-javier",
+      "description": "Portrait of Javier Rodríguez",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCpHnWhVxGsmZbXrE_KYCPdcSHEcCOmV7GIxq9-owOj3BHDuwDMEJnEBEEEN5qc7LBANLFRduTTVQtOquM43OZDkieYwW8Idq36UX-wWtLxMezqUnEHIm9Fow_kCAzDh9ZVb9U_fGyyxC4a-rwxvkBZ6H0PKKomC-yV34vn_hpz3mNvWC6kEaeIMnuSqJWIr5-ZNyZDHAfPG3MzlusUl-hCGro4ngENeaElW-Q6auidAsDreSbr8ZFJ6feV7sLZfHEqsaWDEvxzyQ",
+      "imageHint": "man portrait"
     },
     {
       "id": "sponsor1",
@@ -128,9 +128,15 @@
     },
     {
       "id": "about-hero",
-      "description": "A cat looking pensively out of a window.",
-      "imageUrl": "https://images.unsplash.com/photo-1613318624147-a28012083dea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXQlMjB3aW5kb3d8ZW58MHx8fHwxNzcwNzc0MTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cat window"
+      "description": "Cute orange kitten",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBNPUJjGjqXUPRlIe7Tjle1qNnhHvRN_PXEI8LpLrnAUXASN0VmFsqOo6wsKIPSgmYq2sUuvydXzhycG9qIYTXS8TqBgoAfZw1206RM77FWjp_BgQ1EvYa3qZ6_ykhmzv6FbhdIJ_fudjivdJiXh7khinIpbIYV2QvgrFt5KkzT6nvR1mnn134msuXzmcwbyO80JKVPudK8ZCegl7idkjKFlVaRzrIzMWMCEVb9vVvqNfOWOgD0Yidj_P0N5e_aU1ag089njccd6A",
+      "imageHint": "orange kitten"
+    },
+    {
+      "id": "about-mission",
+      "description": "Rescued cat being cared for",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAs851QFEx1fQ-5JJf3hB5vj93o1AnKpQtQ7GJeXHvdXTmZEhsoTL9vJE9EdXgeONjyGap7KiYEOAn1PSrnu1FcXpqavki5xKjGKi2SGELDVC1OGQbG9zFMxgnzWtKwCzJAnOkCpmo4p1DHojNNyxVmRWU_2VzaDgNStoOJygv0mTZdINw67ts4npOu9T1D5RjdwjRXrL7UpPFByb8ohYcvN42I4hy1yI0TppHCObuEGIqbRBH-tk7TIVyEzw9Vgzm2lg84dQXIgA",
+      "imageHint": "rescued cat"
     }
   ]
 }

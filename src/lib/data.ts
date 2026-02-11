@@ -10,6 +10,13 @@ import {
   FileText,
   Award,
   Heart,
+  Info,
+  Eye,
+  Handshake,
+  Share2,
+  Phone,
+  Clock,
+  MapPin,
 } from 'lucide-react';
 
 export type Cat = {
@@ -132,22 +139,26 @@ export const volunteers = [
   {
     name: 'Ana Pérez',
     role: 'Coordinadora de Adopciones',
-    imageId: 'volunteer1',
+    imageId: 'volunteer-ana',
+    quote: 'Un gato es la mejor compañía que podrías pedir.'
   },
   {
     name: 'Carlos Gómez',
     role: 'Rescatista y Cuidador',
-    imageId: 'volunteer2',
+    imageId: 'volunteer-carlos',
+    quote: 'No hay nada como el ronroneo de un rescatado.'
   },
   {
     name: 'Luisa Fernández',
     role: 'Logística y Eventos',
-    imageId: 'volunteer3',
+    imageId: 'volunteer-luisa',
+    quote: 'Organizar eventos por ellos es mi mayor alegría.'
   },
   {
     name: 'Javier Rodríguez',
     role: 'Redes Sociales',
-    imageId: 'volunteer4',
+    imageId: 'volunteer-javier',
+    quote: 'Cuento sus historias para que lleguen a todos.'
   },
 ];
 
@@ -168,4 +179,22 @@ export const sponsors = [
     name: 'The Meow Foundation',
     imageId: 'sponsor4',
   },
+];
+
+export const values = [
+  {
+    icon: Heart,
+    title: 'Empatía',
+    description: 'Entendemos cada rescate como una historia única que merece ser tratada con amor, paciencia y máxima dedicación.'
+  },
+  {
+    icon: Eye,
+    title: 'Transparencia',
+    description: 'Cada recurso que recibimos es destinado íntegramente al bienestar de nuestros gatitos, con rendición de cuentas clara.'
+  },
+  {
+    icon: Handshake,
+    title: 'Compromiso',
+    description: 'No nos detenemos hasta encontrar el hogar perfecto para cada uno de nuestros rescatados, asegurando su felicidad.'
+  }
 ];
