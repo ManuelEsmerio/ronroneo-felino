@@ -15,6 +15,7 @@ export type Cat = {
   age: string;
   sex: 'Macho' | 'Hembra';
   category: 'Cachorro' | 'Joven' | 'Adulto';
+  energy: 'Baja' | 'Media' | 'Alta';
   status: string;
   tags: string[];
   personality: string;
@@ -51,12 +52,12 @@ export const aboutStats = [
 ];
 
 export const cats: Cat[] = [
-  { name: 'Luna', age: '4 meses', sex: 'Hembra', category: 'Cachorro', status: 'Esterilizado', tags: ['Esterilizado', 'Cariñoso'], personality: 'A Luna le encanta dormir en el regazo y perseguir pelotas de lana. Es la compañera perfecta.', imageId: 'luna-adopt', story: 'Luna fue encontrada maullando en un motor de coche. Tras un buen susto y un chequeo, demostró ser un explorador nato con un corazón de oro.' },
-  { name: 'Simba', age: '1 año', sex: 'Macho', category: 'Joven', status: 'Vacunado', tags: ['Explorador', 'Vacunado'], personality: 'Simba es un explorador nato. Le encanta curiosear cada rincón y es muy juguetón.', imageId: 'simba-adopt', story: 'Simba vivía en una colonia de gatos callejeros. Le costó confiar en los humanos, pero ahora es el gato más faldero y agradecido que puedas conocer.' },
-  { name: 'Mochi', age: '2 años', sex: 'Hembra', category: 'Adulto', status: 'Esterilizado', tags: ['Tranquila', 'Elegante'], personality: 'Mochi es tímida al principio, pero una vez que confía, te seguirá por toda la casa.', imageId: 'mochi-adopt', story: 'Mochi fue abandonado en nuestro refugio. A pesar de su triste comienzo, es un gato noble y paciente que solo busca un regazo tranquilo donde descansar.' },
-  { name: 'Félix', age: '3 años', sex: 'Macho', category: 'Adulto', status: 'Esterilizado', tags: ['Sociable', 'Chato'], personality: 'Félix es un gato muy sociable y vocal. Siempre te dará la bienvenida con un ronroneo.', imageId: 'felix-adopt', story: 'Félix nació en el refugio. Es una bola de energía y alegría que iluminará cualquier hogar con sus travesuras y ronroneos.' },
-  { name: 'Pipa', age: '3 meses', sex: 'Hembra', category: 'Cachorro', status: 'En tratamiento', tags: ['Energética', 'Divertida'], personality: 'Pipa es pura energía. Si buscas un compañero de juegos incansable, ella es la indicada.', imageId: 'pipa-adopt', story: 'Pipa tuvo un dueño que no podía cuidarlo más. Es un gato sabio que sabe lo que quiere: un hogar tranquilo y mucho respeto.'},
-  { name: 'Oliver', age: '5 años', sex: 'Macho', category: 'Adulto', status: 'Esterilizado', tags: ['Relajado', 'Zen'], personality: 'Oliver es el rey de la casa. Un gato sereno, sabio y extremadamente cariñoso.', imageId: 'oliver-adopt', story: 'Oliver apareció en la puerta de una voluntaria una noche de estrellas. Parece que bajó del cielo para llenar de alegría un hogar.' },
+  { name: 'Luna', age: '4 meses', sex: 'Hembra', category: 'Cachorro', energy: 'Media', status: 'Esterilizado', tags: ['Esterilizado', 'Cariñoso'], personality: 'A Luna le encanta dormir en el regazo y perseguir pelotas de lana. Es la compañera perfecta.', imageId: 'luna-adopt', story: 'Luna fue encontrada maullando en un motor de coche. Tras un buen susto y un chequeo, demostró ser un explorador nato con un corazón de oro.' },
+  { name: 'Simba', age: '1 año', sex: 'Macho', category: 'Joven', energy: 'Alta', status: 'Vacunado', tags: ['Explorador', 'Vacunado'], personality: 'Simba es un explorador nato. Le encanta curiosear cada rincón y es muy juguetón.', imageId: 'simba-adopt', story: 'Simba vivía en una colonia de gatos callejeros. Le costó confiar en los humanos, pero ahora es el gato más faldero y agradecido que puedas conocer.' },
+  { name: 'Mochi', age: '2 años', sex: 'Hembra', category: 'Adulto', energy: 'Baja', status: 'Esterilizado', tags: ['Tranquila', 'Elegante'], personality: 'Mochi es tímida al principio, pero una vez que confía, te seguirá por toda la casa.', imageId: 'mochi-adopt', story: 'Mochi fue abandonado en nuestro refugio. A pesar de su triste comienzo, es un gato noble y paciente que solo busca un regazo tranquilo donde descansar.' },
+  { name: 'Félix', age: '3 años', sex: 'Macho', category: 'Adulto', energy: 'Media', status: 'Esterilizado', tags: ['Sociable', 'Chato'], personality: 'Félix es un gato muy sociable y vocal. Siempre te dará la bienvenida con un ronroneo.', imageId: 'felix-adopt', story: 'Félix nació en el refugio. Es una bola de energía y alegría que iluminará cualquier hogar con sus travesuras y ronroneos.' },
+  { name: 'Pipa', age: '3 meses', sex: 'Hembra', category: 'Cachorro', energy: 'Alta', status: 'En tratamiento', tags: ['Energética', 'Divertida'], personality: 'Pipa es pura energía. Si buscas un compañero de juegos incansable, ella es la indicada.', imageId: 'pipa-adopt', story: 'Pipa tuvo un dueño que no podía cuidarlo más. Es un gato sabio que sabe lo que quiere: un hogar tranquilo y mucho respeto.'},
+  { name: 'Oliver', age: '5 años', sex: 'Macho', category: 'Adulto', energy: 'Baja', status: 'Esterilizado', tags: ['Relajado', 'Zen'], personality: 'Oliver es el rey de la casa. Un gato sereno, sabio y extremadamente cariñoso.', imageId: 'oliver-adopt', story: 'Oliver apareció en la puerta de una voluntaria una noche de estrellas. Parece que bajó del cielo para llenar de alegría un hogar.' },
 ];
 
 export const adoptionSidebarSteps = [

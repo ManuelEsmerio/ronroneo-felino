@@ -1,7 +1,13 @@
+'use client';
+import { Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
 import AdoptableCats from '../(sections)/adoptable-cats';
 import AdoptionProcess from '../(sections)/adoption-process';
 
-export default function AdoptionPage() {
+function AdoptionPageContent() {
+  const searchParams = useSearchParams();
+  const search = searchParams.get('search');
+
   return (
     <main className="max-w-7xl mx-auto px-6 py-12">
       <div className="mb-12">
@@ -18,7 +24,7 @@ export default function AdoptionPage() {
       </div>
       <div className="flex flex-col lg:flex-row gap-8">
         <div className="flex-grow">
-          <AdoptableCats />
+          <AdoptableCats initialSearchTerm={search} />
         </div>
         <aside className="lg:w-80 flex-shrink-0">
           <AdoptionProcess />
@@ -26,4 +32,12 @@ export default function AdoptionPage() {
       </div>
     </main>
   );
+}
+
+export default function AdoptionPage() {
+  return (
+    <Suspense>
+      <AdoptionPageContent />
+    </Suspense>
+  )
 }
