@@ -27,10 +27,40 @@ const materialHelpData = {
         description: 'Necesitamos alimento de calidad para gatitos de todas las edades, especialmente comida húmeda para los más peques.',
         icon: Utensils,
         categories: {
-            'Húmeda (Gatitos)': ['Royal Canin Mother & Babycat', 'Pro Plan Kitten', 'Vitalcan Complete Kitten'],
-            'Seca (Gatitos)': ['Royal Canin Kitten', 'Pro Plan Kitten', 'Equilibrio Kitten'],
-            'Húmeda (Adultos)': ['Royal Canin Adult', 'Pro Plan Adult', 'Sheba', 'Whiskas'],
-            'Seca (Adultos)': ['Royal Canin Fit 32', 'Pro Plan Adult', 'Vitalcan Complete Adult'],
+            'Húmeda (Gatitos)': [
+                'Royal Canin Mother & Babycat',
+                'Pro Plan Kitten',
+                'Vitalcan Complete Kitten',
+                'Tiki Cat Velvet Mousse',
+                'Les Repas Plaisir Paté',
+            ],
+            'Seca (Gatitos)': [
+                'Royal Canin Kitten',
+                'Pro Plan Kitten',
+                'Hill’s Science Diet Kitten',
+                'Nupec Felino Kitten',
+                'Equilibrio Kitten'
+            ],
+            'Húmeda (Adultos)': [
+                'Les Repas Plaisir Multipack',
+                'Purina Fancy Feast',
+                'Felix Alimento para gato',
+                'Sheba Perfect Portions',
+                'Halo Comida Húmeda',
+                'Meow Mix Market Select',
+                'Nulo Cat Paté Variado'
+            ],
+            'Seca (Adultos)': [
+                'Mixi para Gato sabor pollo',
+                'maka recetas Maka Receta Original',
+                'Care Cat Alimento para gatos',
+                'Hi Cat Alimento para Gato',
+                'Royal Canin',
+                'Hill’s Science Diet',
+                'Nupec',
+                'Diamond',
+                'Taste of the Wild',
+            ],
         }
     },
     litter: {
@@ -38,7 +68,21 @@ const materialHelpData = {
         description: 'El consumo de arena es constante. Preferimos marcas que no levanten polvo para proteger sus vías respiratorias.',
         icon: Sparkles,
         categories: {
-            'Marcas': ['Tidy Cats', 'Absorsol', 'Top K9', 'MICHY'],
+            'Marcas Populares': [
+                'Scoop Away Complete',
+                'Fresh Step Multi-Cat con Febreze',
+                'Arena Para Gato Purrrfect Cat Litter',
+                'Purina Tidy Cats',
+                'Precious Cat Classic Premium',
+                'World’s Best Cat Litter',
+                'Katsil Eco Max Natural',
+                'Mikato Arena para Gatos',
+                'ARM & HAMMER Clump & Seal Platinum',
+            ],
+            'Marcas Económicas': [
+                'Special Kitty',
+                'Presentaciones genéricas',
+            ],
             'Características': ['Aglomerante', 'Bajo en polvo', 'Sin perfume preferiblemente']
         }
     },
@@ -47,6 +91,14 @@ const materialHelpData = {
         description: 'Desparasitantes, gasas, suero y vitaminas. Las medicinas son vitales para los recién llegados.',
         icon: HeartPulse,
         categories: {
+            'Calmantes': [
+                'Pet Naturals of Vermont',
+                'HomePet Feline Anxiety Relief',
+                'Aceite Relajante Señor Cat',
+                'Spray Antiestrés Natural',
+                'Tabletas Calmantes T-relief',
+                'Healthy Potions Stress Relief',
+            ],
             'Antiparasitarios': ['Total Full LC Gatos', 'Meltra', 'Advocate (pipeta)'],
             'Botiquín': ['Gasas estériles', 'Solución fisiológica', 'Iodo povidona', 'Clorhexidina'],
             'Vitaminas': ['Glicopan Pet', 'Nutri-plus gel', 'Hierro Dextrano']

@@ -40,7 +40,7 @@ export default function SupportModal({ isOpen, onClose, title, description, icon
           </DialogDescription>
         </DialogHeader>
         <Tabs defaultValue={categoryKeys[0]} className="w-full mt-4">
-          <TabsList className="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          <TabsList className="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
              {categoryKeys.map((category) => (
               <TabsTrigger key={category} value={category}>{category}</TabsTrigger>
             ))}
