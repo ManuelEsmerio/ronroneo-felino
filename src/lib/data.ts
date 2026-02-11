@@ -3,20 +3,15 @@ import {
   Stethoscope,
   Home,
   HeartHandshake,
-  Facebook,
-  Instagram,
-  Mail,
   Search,
   FileText,
   Award,
   Heart,
-  Info,
   Eye,
   Handshake,
-  Share2,
-  Phone,
-  Clock,
-  MapPin,
+  Users,
+  Sparkles,
+  HeartPulse,
 } from 'lucide-react';
 
 export type Cat = {
@@ -107,13 +102,13 @@ export const socialLinks = {
   facebook: 'https://facebook.com',
   instagram: 'https://instagram.com',
   whatsapp: 'https://wa.me/5491123456789',
-  email: 'mailto:contacto@ronroneofelino.com',
+  email: 'mailto:hola@ronroneofelino.org',
 };
 
 export const footerNavLinks = [
-    { href: '/adoption', label: 'Adoptar' },
-    { href: '/blog', label: 'Blog' },
-    { href: '/support', label: 'Apoyar' },
+    { href: '/about-us', label: 'Nuestra Historia' },
+    { href: '/blog', label: 'Casos de Éxito' },
+    { href: '/support', label: 'Transparencia' },
     { href: '/contact', label: 'Contacto' },
 ];
 

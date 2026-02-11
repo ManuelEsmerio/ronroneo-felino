@@ -137,6 +137,12 @@
       "description": "Rescued cat being cared for",
       "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAs851QFEx1fQ-5JJf3hB5vj93o1AnKpQtQ7GJeXHvdXTmZEhsoTL9vJE9EdXgeONjyGap7KiYEOAn1PSrnu1FcXpqavki5xKjGKi2SGELDVC1OGQbG9zFMxgnzWtKwCzJAnOkCpmo4p1DHojNNyxVmRWU_2VzaDgNStoOJygv0mTZdINw67ts4npOu9T1D5RjdwjRXrL7UpPFByb8ohYcvN42I4hy1yI0TppHCObuEGIqbRBH-tk7TIVyEzw9Vgzm2lg84dQXIgA",
       "imageHint": "rescued cat"
+    },
+    {
+      "id": "support-hero",
+      "description": "Heartwarming photo of a kitten being gently petted",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAUV7dayfAnXzRTGLdLcX-9q_dgp5pHUCdCvflFuP7N_O1-nw844WPMZ3fmAta1TINULlOyU1iF210RmqIoVYPO4cvW-Oe0YfOu-PFvlL03Umqxxg0YkV9UuXKHqF0GNOHC6hUBj0vmvL8R1ByqCke0-y73GaZ1FHsoFo1CNDfW8A0oPEq84W4dn1qW2xRoCKBamwCRZDpHHH_YHXnjxz9ZwF2OPUCRfHYmxgJdW_kgXmasW8A6s544vx_EahukGof8fUpENDF5QA",
+      "imageHint": "kitten petted"
     }
   ]
 }

@@ -17,17 +17,17 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['Plus Jakarta Sans', 'sans-serif'],
-        headline: ['Plus Jakarta Sans', 'sans-serif'],
-        display: ['Plus Jakarta Sans', 'sans-serif'],
+        body: ['Manrope', 'sans-serif'],
+        headline: ['Manrope', 'sans-serif'],
+        display: ['Manrope', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
         background: 'hsl(var(--background))',
-        'background-light': '#ffffff',
-        'background-dark': '#0f172a',
-        'accent-beige': '#FDF8F2',
-        'accent-pink': '#FFF0F3',
+        'background-light': '#f6f8f6',
+        'background-dark': '#112116',
+        "neutral-soft": "#e9ede9",
+        "accent-deep": "#0d4d24",
         foreground: 'hsl(var(--foreground))',
         card: {
           DEFAULT: 'hsl(var(--card))',
@@ -69,8 +69,8 @@ export default {
         },
       },
       borderRadius: {
-        xl: '1.5rem',
-        lg: '1rem',
+        xl: '3rem',
+        lg: '2rem',
         DEFAULT: '1rem',
         md: 'calc(1rem - 4px)',
         sm: 'calc(1rem - 8px)',

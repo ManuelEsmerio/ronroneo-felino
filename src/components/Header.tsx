@@ -21,11 +21,11 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-100 dark:border-slate-800">
+    <header className="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
-            <PawPrint className="text-white" />
+            <PawPrint className="text-primary-foreground" />
           </div>
           <span className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
             Ronroneo<span className="text-primary text-2xl">.</span>Felino
@@ -33,19 +33,22 @@ export default function Header() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-8 font-semibold text-sm">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className={cn(
-                "font-medium hover:text-primary transition-colors",
-                pathname === link.href ? "text-primary font-semibold" : ""
+                "hover:text-primary transition-colors",
+                pathname === link.href ? "text-primary border-b-2 border-primary pb-1" : ""
               )}
             >
               {link.label}
             </Link>
           ))}
+          <Button asChild size="sm" className='rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all'>
+            <Link href="/support#financial">Donar ahora</Link>
+          </Button>
           <ThemeToggle />
         </nav>
 
@@ -59,10 +62,10 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-[300px] bg-background">
-              <SheetHeader className="border-b border-primary/10 pb-4">
+              <SheetHeader className="border-b pb-4">
                 <Link href="/" className="flex items-center gap-2" onClick={closeMobileMenu}>
                   <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
-                    <PawPrint className="h-4 w-4 text-white" />
+                    <PawPrint className="h-4 w-4 text-primary-foreground" />
                   </div>
                   <span className="text-lg font-extrabold">
                     Ronroneo<span className="text-primary text-xl">.</span>Felino
@@ -83,7 +86,13 @@ export default function Header() {
                     {link.label}
                   </Link>
                 ))}
+                 <Button asChild className='rounded-full font-bold'>
+                    <Link href="/support#financial">Donar ahora</Link>
+                </Button>
               </nav>
+               <div className="absolute bottom-6 right-6">
+                <ThemeToggle />
+              </div>
             </SheetContent>
           </Sheet>
         </div>
