@@ -1,39 +1,51 @@
 import Link from 'next/link';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { supportMethods } from '@/lib/data';
-import { Button } from '@/components/ui/button';
+import { ArrowRight } from 'lucide-react';
+import { helpMethods } from '@/lib/data';
+import { cn } from '@/lib/utils';
 
 export default function HowToSupport() {
   return (
-    <section id="apoyar" className="py-16 md:py-24 bg-card">
-      <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center mb-12">
-          <h2 className="font-headline text-4xl font-bold text-primary">
-            Formas de Apoyar
+    <section
+      className="py-24 bg-accent-pink/30 dark:bg-slate-900/30"
+      id="como-apoyar"
+    >
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-4">
+            ¿Cómo puedes apoyar?
           </h2>
-          <p className="mt-2 text-lg text-muted-foreground">
-            Cada gesto de ayuda, por pequeño que sea, hace una gran diferencia.
+          <p className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg">
+            No necesitas mucho para hacer una gran diferencia. Tu aporte llega
+            directamente a los gatitos.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {supportMethods.map((method) => (
-            <Card key={method.title} className="flex flex-col items-center text-center p-6">
-              <CardHeader>
-                <div className="flex h-16 w-16 items-center justify-center rounded-full bg-secondary text-primary">
-                  <method.icon className="h-8 w-8" />
-                </div>
-              </CardHeader>
-              <CardContent className="flex-grow">
-                <CardTitle className="font-headline text-2xl">{method.title}</CardTitle>
-                <p className="mt-2 text-muted-foreground">{method.description}</p>
-              </CardContent>
-            </Card>
+        <div className="grid md:grid-cols-3 gap-8">
+          {helpMethods.map((method) => (
+            <div
+              key={method.title}
+              className="bg-white dark:bg-slate-800 p-10 rounded-xl shadow-sm hover:shadow-xl transition-shadow border border-slate-100 dark:border-slate-700"
+            >
+              <div
+                className={cn(
+                  'w-16 h-16 rounded-full flex items-center justify-center mb-6',
+                  method.colorClass
+                )}
+              >
+                <method.icon className="h-8 w-8" />
+              </div>
+              <h3 className="text-2xl font-bold mb-4">{method.title}</h3>
+              <p className="text-slate-600 dark:text-slate-400 mb-6">
+                {method.description}
+              </p>
+              <Link
+                href={method.link}
+                className="text-primary font-bold flex items-center gap-1 group"
+              >
+                {method.linkText}
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </Link>
+            </div>
           ))}
-        </div>
-         <div className="mt-12 text-center">
-          <Button asChild size="lg" className="font-headline text-xl">
-            <Link href="#donaciones">Hacer un Donativo</Link>
-          </Button>
         </div>
       </div>
     </section>
