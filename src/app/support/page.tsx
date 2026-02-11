@@ -2,31 +2,90 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
+import { useState } from 'react';
 import {
   ArrowRight,
-  CheckCircle2,
   Heart,
   HeartPulse,
   List,
-  Lock,
   Share2,
-  ShieldCheck,
-  ShoppingCart,
   Sparkles,
   Users,
   Utensils,
+  CreditCard,
+  Copy
 } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { useToast } from '@/hooks/use-toast';
+import SupportModal from '../(sections)/support-modal';
+
+const materialHelpData = {
+    food: {
+        title: 'Comida Seca y Húmeda',
+        description: 'Necesitamos alimento de calidad para gatitos de todas las edades, especialmente comida húmeda para los más peques.',
+        icon: Utensils,
+        categories: {
+            'Húmeda (Gatitos)': ['Royal Canin Mother & Babycat', 'Pro Plan Kitten', 'Vitalcan Complete Kitten'],
+            'Seca (Gatitos)': ['Royal Canin Kitten', 'Pro Plan Kitten', 'Equilibrio Kitten'],
+            'Húmeda (Adultos)': ['Royal Canin Adult', 'Pro Plan Adult', 'Sheba', 'Whiskas'],
+            'Seca (Adultos)': ['Royal Canin Fit 32', 'Pro Plan Adult', 'Vitalcan Complete Adult'],
+        }
+    },
+    litter: {
+        title: 'Arena Aglomerante',
+        description: 'El consumo de arena es constante. Preferimos marcas que no levanten polvo para proteger sus vías respiratorias.',
+        icon: Sparkles,
+        categories: {
+            'Marcas': ['Tidy Cats', 'Absorsol', 'Top K9', 'MICHY'],
+            'Características': ['Aglomerante', 'Bajo en polvo', 'Sin perfume preferiblemente']
+        }
+    },
+    medicines: {
+        title: 'Medicinas y Cuidado',
+        description: 'Desparasitantes, gasas, suero y vitaminas. Las medicinas son vitales para los recién llegados.',
+        icon: HeartPulse,
+        categories: {
+            'Antiparasitarios': ['Total Full LC Gatos', 'Meltra', 'Advocate (pipeta)'],
+            'Botiquín': ['Gasas estériles', 'Solución fisiológica', 'Iodo povidona', 'Clorhexidina'],
+            'Vitaminas': ['Glicopan Pet', 'Nutri-plus gel', 'Hierro Dextrano']
+        }
+    }
+}
+
+type ModalDataType = typeof materialHelpData.food | typeof materialHelpData.litter | typeof materialHelpData.medicines;
+
 
 export default function SupportPage() {
+  const { toast } = useToast();
   const supportHeroImage = PlaceHolderImages.find(
     (img) => img.id === 'support-hero'
   );
+  const qrImage = PlaceHolderImages.find((img) => img.id === 'qrCode');
+
+  const [modalData, setModalData] = useState<ModalDataType | null>(null);
+  
+  const handleCopy = (value: string) => {
+    navigator.clipboard.writeText(value);
+    toast({
+      title: 'Copiado al portapapeles',
+      description: `${value}`,
+    });
+  };
+  
+  const bankDetails = [
+    { label: 'Alias', value: 'RONRONEO.FELINO.MP', isMono: true },
+    { label: 'CVU', value: '0000003100012345678901', isMono: true },
+    { label: 'Titular', value: 'Asociación Civil Ronroneo', isMono: false },
+  ];
+  
+  const handleOpenModal = (type: 'food' | 'litter' | 'medicines') => {
+    setModalData(materialHelpData[type]);
+  }
 
   return (
+    <>
     <main className="max-w-7xl mx-auto px-6 py-12">
       <header className="flex flex-col md:flex-row items-center gap-12 mb-20">
         <div className="flex-1 space-y-6">
@@ -86,62 +145,45 @@ export default function SupportPage() {
               refugio.
             </p>
           </div>
-          <div className="hidden md:block">
-            <Link
-              className="text-primary font-bold flex items-center gap-2 hover:underline"
-              href="#"
-            >
-              Ver Wishlist Completa <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <div className="group bg-white dark:bg-slate-800/50 p-8 rounded-lg border border-primary/10 hover:border-primary transition-all hover:shadow-2xl hover:shadow-primary/5">
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
               <Utensils className="text-primary group-hover:text-primary-foreground h-8 w-8" />
             </div>
-            <h3 className="text-xl font-bold mb-3">Comida Seca y Húmeda</h3>
+            <h3 className="text-xl font-bold mb-3">{materialHelpData.food.title}</h3>
             <p className="text-slate-500 mb-8 text-sm leading-relaxed">
-              Necesitamos alimento de calidad para gatitos de todas las edades,
-              especialmente comida húmeda para los más peques.
+              {materialHelpData.food.description}
             </p>
-            <Button className="w-full" asChild>
-                <Link href="#">
-                    <ShoppingCart className="mr-2 h-4 w-4" />
-                    Amazon Wishlist
-                </Link>
+            <Button className="w-full" onClick={() => handleOpenModal('food')}>
+                <List className="mr-2 h-4 w-4" />
+                Ver Marcas Recomendadas
             </Button>
           </div>
           <div className="group bg-white dark:bg-slate-800/50 p-8 rounded-lg border border-primary/10 hover:border-primary transition-all hover:shadow-2xl hover:shadow-primary/5">
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
               <Sparkles className="text-primary group-hover:text-primary-foreground h-8 w-8" />
             </div>
-            <h3 className="text-xl font-bold mb-3">Arena Aglomerante</h3>
+            <h3 className="text-xl font-bold mb-3">{materialHelpData.litter.title}</h3>
             <p className="text-slate-500 mb-8 text-sm leading-relaxed">
-              El consumo de arena es constante. Preferimos marcas que no
-              levanten polvo para proteger sus vías respiratorias.
+              {materialHelpData.litter.description}
             </p>
-            <Button className="w-full" asChild>
-                <Link href="#">
-                    <List className="mr-2 h-4 w-4" />
-                    Ver Marcas
-                </Link>
+            <Button className="w-full" onClick={() => handleOpenModal('litter')}>
+                <List className="mr-2 h-4 w-4" />
+                Ver Marcas Recomendadas
             </Button>
           </div>
           <div className="group bg-white dark:bg-slate-800/50 p-8 rounded-lg border border-primary/10 hover:border-primary transition-all hover:shadow-2xl hover:shadow-primary/5">
             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
               <HeartPulse className="text-primary group-hover:text-primary-foreground h-8 w-8" />
             </div>
-            <h3 className="text-xl font-bold mb-3">Medicinas y Cuidado</h3>
+            <h3 className="text-xl font-bold mb-3">{materialHelpData.medicines.title}</h3>
             <p className="text-slate-500 mb-8 text-sm leading-relaxed">
-              Desparasitantes, gasas, suero y vitaminas. Las medicinas son
-              vitales para los recién llegados.
+              {materialHelpData.medicines.description}
             </p>
-            <Button className="w-full" asChild>
-                <Link href="#">
-                    <List className="mr-2 h-4 w-4" />
-                    Ver Listado
-                </Link>
+            <Button className="w-full" onClick={() => handleOpenModal('medicines')}>
+                <List className="mr-2 h-4 w-4" />
+                Ver Listado de Medicinas
             </Button>
           </div>
         </div>
@@ -155,75 +197,68 @@ export default function SupportPage() {
           <h2 className="text-4xl font-extrabold mb-4">Ayuda Económica</h2>
           <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
             Tu aporte financiero nos permite pagar facturas veterinarias
-            críticas y mantener el refugio en óptimas condiciones.
+            críticas y mantener el refugio en óptimas condiciones. Puedes hacerlo vía transferencia bancaria.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-          <div className="bg-white dark:bg-slate-900 p-10 rounded-lg shadow-xl relative overflow-hidden">
-            <div className="absolute top-0 right-0 bg-primary px-6 py-2 rounded-bl-lg font-bold text-primary-foreground text-xs tracking-widest uppercase">
-              Más impacto
+        <div className="bg-slate-900 rounded-xl p-8 md:p-12 text-white relative overflow-hidden shadow-2xl max-w-2xl mx-auto">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-primary/20 rounded-full blur-[120px]"></div>
+          <div className="relative z-10">
+            <div className="flex justify-between items-start mb-12">
+              <div>
+                <h3 className="text-2xl font-bold mb-1">Datos Bancarios</h3>
+                <p className="text-slate-400">Transferencia Directa</p>
+              </div>
+              <CreditCard className="text-primary h-8 w-8" />
             </div>
-            <h3 className="text-2xl font-extrabold mb-4">Apadrina un Gatito</h3>
-            <p className="text-slate-500 mb-8">
-              Conviértete en el ángel guardián de un gato con necesidades
-              especiales mediante una donación mensual.
-            </p>
-            <ul className="space-y-4 mb-10">
-              <li className="flex items-center gap-3 text-sm font-medium">
-                <CheckCircle2 className="text-primary h-5 w-5" />
-                Actualizaciones mensuales por email
-              </li>
-              <li className="flex items-center gap-3 text-sm font-medium">
-                <CheckCircle2 className="text-primary h-5 w-5" />
-                Cubre comida y atención veterinaria
-              </li>
-              <li className="flex items-center gap-3 text-sm font-medium">
-                <CheckCircle2 className="text-primary h-5 w-5" />
-                Certificado de padrino digital
-              </li>
-            </ul>
-            <Button size="lg" className="w-full text-lg h-auto font-bold">
-              Apadrinar desde 10€/mes
-            </Button>
-          </div>
-          <div className="space-y-6">
-            <div className="bg-white/50 dark:bg-slate-800/50 p-8 rounded-lg border-2 border-dashed border-primary/30">
-              <h4 className="text-xl font-bold mb-4">Donación Puntual</h4>
-              <p className="text-sm text-slate-500 mb-6 italic">
-                "No hay monto pequeño cuando se trata de salvar vidas."
+            <div className="space-y-8">
+              {bankDetails.map((detail) => (
+                <div key={detail.label}>
+                  <label className="block text-xs uppercase tracking-widest text-slate-500 font-bold mb-2">
+                    {detail.label}
+                  </label>
+                  <div className="flex items-center justify-between bg-white/5 border border-white/10 p-4 rounded-lg">
+                    <span
+                      className={`text-lg tracking-tight ${
+                        detail.isMono
+                          ? 'font-mono text-primary'
+                          : 'font-medium'
+                      }`}
+                    >
+                      {detail.value}
+                    </span>
+                    {detail.isMono && (
+                      <Button
+                        variant="ghost"
+                        size="icon"
+                        className="hover:text-primary transition-colors h-auto w-auto p-0"
+                        onClick={() => handleCopy(detail.value)}
+                      >
+                        <Copy className="h-5 w-5" />
+                      </Button>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div className="mt-12 pt-8 border-t border-white/10 flex items-center gap-4">
+              <div className="p-2 bg-white rounded-lg">
+                {qrImage ? (
+                  <div className="w-16 h-16 relative">
+                    <Image
+                      src={qrImage.imageUrl}
+                      alt={qrImage.description}
+                      fill
+                      className="object-cover rounded"
+                      data-ai-hint={qrImage.imageHint}
+                    />
+                  </div>
+                ) : (
+                  <div className="w-16 h-16 bg-slate-200 rounded animate-pulse"></div>
+                )}
+              </div>
+              <p className="text-sm text-slate-400">
+                Escanea el código QR para donar rápidamente vía Mercado Pago.
               </p>
-              <div className="grid grid-cols-3 gap-3 mb-6">
-                <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">5€</Button>
-                <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">20€</Button>
-                <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">50€</Button>
-              </div>
-              <div className="relative mb-6">
-                <Input
-                  className="bg-white dark:bg-slate-700 border-primary/20 rounded-full px-6 py-3 h-auto focus:ring-primary focus:border-primary"
-                  placeholder="Otro monto"
-                  type="number"
-                />
-                <span className="absolute right-6 top-3 text-slate-400 font-bold">
-                  €
-                </span>
-              </div>
-              <Button size="lg" className="w-full h-auto text-lg dark:bg-slate-200 dark:text-slate-900">
-                Donar una vez
-              </Button>
-            </div>
-            <div className="flex items-center justify-center gap-8 text-slate-400">
-              <div className="flex items-center gap-2">
-                <Lock className="h-4 w-4" />
-                <span className="text-xs font-bold uppercase tracking-wider">
-                  Pago Seguro
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="h-4 w-4" />
-                <span className="text-xs font-bold uppercase tracking-wider">
-                  Transparencia
-                </span>
-              </div>
             </div>
           </div>
         </div>
@@ -281,5 +316,16 @@ export default function SupportPage() {
         </div>
       </section>
     </main>
+    {modalData && (
+        <SupportModal 
+            isOpen={!!modalData}
+            onClose={() => setModalData(null)}
+            title={modalData.title}
+            description={modalData.description}
+            icon={modalData.icon}
+            categories={modalData.categories}
+        />
+    )}
+    </>
   );
 }
