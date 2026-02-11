@@ -72,15 +72,17 @@ export default function CatModal({ cat, isOpen, onClose }: CatModalProps) {
                         <>
                             <DialogHeader>
                                 <DialogTitle className="font-headline text-4xl mb-4">{cat.name}</DialogTitle>
-                                <DialogDescription as="div">
+                                <div className="text-sm text-muted-foreground">
                                     <div className="flex flex-wrap gap-2 mb-4">
                                         <Badge variant="secondary">{cat.age}</Badge>
-                                        <Badge variant={cat.status?.startsWith('Esterilizado') ? 'default' : 'outline'} className={cat.status?.startsWith('Esterilizado') ? 'bg-primary/80 text-primary-foreground' : ''}>
-                                            {cat.status}
-                                        </Badge>
+                                        {cat.status && (
+                                            <Badge variant={cat.status.startsWith('Esterilizado') ? 'default' : 'outline'} className={cat.status.startsWith('Esterilizado') ? 'bg-primary/80 text-primary-foreground' : ''}>
+                                                {cat.status}
+                                            </Badge>
+                                        )}
                                     </div>
-                                    <p className="text-muted-foreground text-base">{cat.personality}</p>
-                                </DialogDescription>
+                                    <p className="text-base text-muted-foreground">{cat.personality}</p>
+                                </div>
                             </DialogHeader>
                             <div className="py-6">
                                 <h4 className="font-bold text-lg mb-2">Un poco más sobre {cat.name}...</h4>
