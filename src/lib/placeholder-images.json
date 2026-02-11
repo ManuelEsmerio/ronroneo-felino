@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "heroCat",
+      "description": "A beautiful cat looking thoughtfully towards the horizon, symbolizing hope and a new beginning.",
+      "imageUrl": "https://images.unsplash.com/photo-1608032364895-0da67af36cd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzA3NzQxOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat portrait"
+    },
+    {
+      "id": "cat1",
+      "description": "A playful orange tabby kitten named Mochi.",
+      "imageUrl": "https://images.unsplash.com/photo-1740813625811-a7dc8809ff40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvcmFuZ2UlMjBraXR0ZW58ZW58MHx8fHwxNzcwNzc0MTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orange kitten"
+    },
+    {
+      "id": "cat2",
+      "description": "A shy but sweet calico kitten named Luna.",
+      "imageUrl": "https://images.unsplash.com/photo-1526452765549-517b13adb4f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxpY28lMjBraXR0ZW58ZW58MHx8fHwxNzcwNzc0MTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "calico kitten"
+    },
+    {
+      "id": "cat3",
+      "description": "A majestic long-haired cat named Simba.",
+      "imageUrl": "https://images.unsplash.com/photo-1767363876614-886206165baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWplc3RpYyUyMGNhdHxlbnwwfHx8fDE3NzA3MjE4MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "majestic cat"
+    },
+    {
+      "id": "cat4",
+      "description": "A curious and adventurous tabby kitten named Nala.",
+      "imageUrl": "https://images.unsplash.com/photo-1759544102982-802ff6c352e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjdXJpb3VzJTIwa2l0dGVufGVufDB8fHx8MTc3MDc3NDE5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "curious kitten"
+    },
+    {
+      "id": "qrCode",
+      "description": "A sample QR code for donations.",
+      "imageUrl": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxRUiUyMGNvZGV8ZW58MHx8fHwxNzcwNzM3MjA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "QR code"
+    },
+    {
+      "id": "blog1",
+      "description": "A cat looking out a window, representing its past life.",
+      "imageUrl": "https://images.unsplash.com/photo-1683031165846-772129b8ad34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXQlMjB3aW5kb3d8ZW58MHx8fHwxNzcwNzc0MTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat window"
+    },
+    {
+      "id": "blog2",
+      "description": "A person gently petting a cat, symbolizing the bond with a new owner.",
+      "imageUrl": "https://images.unsplash.com/photo-1690335466263-35e97fb80499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXR0aW5nJTIwY2F0fGVufDB8fHx8MTc3MDc3NDE5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "petting cat"
+    },
+    {
+      "id": "blog3",
+      "description": "A happy cat resting comfortably on a sofa in a home environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1574144611937-0df059b5ef3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXBweSUyMGNhdHxlbnwwfHx8fDE3NzA3NzQxOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy cat"
+    }
+  ]
 }
