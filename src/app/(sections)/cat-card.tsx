@@ -13,9 +13,10 @@ import type { Cat } from '@/lib/data';
 
 interface CatCardProps {
   cat: Cat;
+  onInterestClick: () => void;
 }
 
-export default function CatCard({ cat }: CatCardProps) {
+export default function CatCard({ cat, onInterestClick }: CatCardProps) {
   const catImage = PlaceHolderImages.find((img) => img.id === cat.imageId);
 
   return (
@@ -34,18 +35,18 @@ export default function CatCard({ cat }: CatCardProps) {
           )}
         </div>
       </CardHeader>
-      <CardContent className="flex-grow p-6">
-        <CardTitle className="font-headline text-2xl">{cat.name}</CardTitle>
+      <CardContent className="flex-grow p-4">
+        <CardTitle className="font-headline text-xl">{cat.name}</CardTitle>
         <div className="mt-2 flex flex-wrap gap-2">
-          <Badge variant="secondary">{cat.age}</Badge>
-          <Badge variant={cat.status.startsWith('Esterilizado') ? 'default' : 'outline'} className={cat.status.startsWith('Esterilizado') ? 'bg-primary/80 text-primary-foreground' : ''}>
+          <Badge variant="secondary" className="text-xs">{cat.age}</Badge>
+          <Badge variant={cat.status.startsWith('Esterilizado') ? 'default' : 'outline'} className={`text-xs ${cat.status.startsWith('Esterilizado') ? 'bg-primary/80 text-primary-foreground' : ''}`}>
             {cat.status}
           </Badge>
         </div>
-        <p className="mt-4 text-muted-foreground">{cat.personality}</p>
+        <p className="mt-3 text-sm text-muted-foreground">{cat.personality}</p>
       </CardContent>
-      <CardFooter className="p-6 pt-0">
-        <Button className="w-full font-headline">Estoy interesado</Button>
+      <CardFooter className="p-4 pt-0">
+        <Button className="w-full font-headline" onClick={onInterestClick}>Estoy interesado</Button>
       </CardFooter>
     </Card>
   );

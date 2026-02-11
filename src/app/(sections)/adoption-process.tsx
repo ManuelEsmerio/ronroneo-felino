@@ -1,6 +1,9 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { adoptionSteps } from '@/lib/data';
+import Link from 'next/link';
+import { Heart } from 'lucide-react';
+
 
 export default function AdoptionProcess() {
   return (
@@ -19,7 +22,7 @@ export default function AdoptionProcess() {
             <Card key={step.step} className="text-center">
               <CardHeader>
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground">
-                  <span className="text-2xl font-bold">{step.step}</span>
+                  <step.icon className="h-8 w-8" />
                 </div>
               </CardHeader>
               <CardContent>
@@ -32,7 +35,12 @@ export default function AdoptionProcess() {
           ))}
         </div>
         <div className="mt-12 text-center">
-          <Button size="lg" className="font-headline text-xl">Quiero Adoptar</Button>
+          <Button asChild size="lg" className="font-headline text-xl">
+            <Link href="#adopcion">
+                <Heart className="mr-2 h-5 w-5" />
+                Quiero Adoptar
+            </Link>
+          </Button>
         </div>
       </div>
     </section>

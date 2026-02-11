@@ -9,6 +9,7 @@ import {
   Search,
   FileText,
   Award,
+  Heart,
 } from 'lucide-react';
 
 export type Cat = {
@@ -17,6 +18,7 @@ export type Cat = {
   status: string;
   personality: string;
   imageId: string;
+  story: string;
 };
 
 export const navLinks = [
@@ -35,17 +37,21 @@ export const aboutStats = [
 ];
 
 export const cats: Cat[] = [
-  { name: 'Mochi', age: '1 año', status: 'Esterilizado/a', personality: 'Juguetón, cariñoso y un poco travieso. Le encanta perseguir pelotitas.', imageId: 'cat1' },
-  { name: 'Luna', age: '2 años', status: 'Esterilizado/a', personality: 'Tímida al principio, pero muy dulce una vez que entra en confianza. Ama las siestas al sol.', imageId: 'cat2' },
-  { name: 'Simba', age: '3 años', status: 'Esterilizado/a', personality: 'Un gato majestuoso y tranquilo. Se lleva bien con otros gatos y le gustan los mimos.', imageId: 'cat3' },
-  { name: 'Nala', age: '8 meses', status: 'Vacunado/a', personality: 'Curiosa y aventurera. Siempre está explorando y buscando nuevos lugares para jugar.', imageId: 'cat4' },
+  { name: 'Mochi', age: '1 año', status: 'Esterilizado/a', personality: 'Juguetón, cariñoso y un poco travieso. Le encanta perseguir pelotitas.', imageId: 'cat1', story: 'Mochi fue encontrado maullando en un motor de coche. Tras un buen susto y un chequeo, demostró ser un explorador nato con un corazón de oro.' },
+  { name: 'Luna', age: '2 años', status: 'Esterilizado/a', personality: 'Tímida al principio, pero muy dulce una vez que entra en confianza. Ama las siestas al sol.', imageId: 'cat2', story: 'Luna vivía en una colonia de gatos callejeros. Le costó confiar en los humanos, pero ahora es la gata más faldera y agradecida que puedas conocer.' },
+  { name: 'Simba', age: '3 años', status: 'Esterilizado/a', personality: 'Un gato majestuoso y tranquilo. Se lleva bien con otros gatos y le gustan los mimos.', imageId: 'cat3', story: 'Simba fue abandonado en nuestro refugio. A pesar de su triste comienzo, es un gato noble y paciente que solo busca un regazo tranquilo donde descansar.' },
+  { name: 'Nala', age: '8 meses', status: 'Vacunado/a', personality: 'Curiosa y aventurera. Siempre está explorando y buscando nuevos lugares para jugar.', imageId: 'cat4', story: 'Nala nació en el refugio. Es una bola de energía y alegría que iluminará cualquier hogar con sus travesuras y ronroneos.' },
+  { name: 'Oreo', age: '4 años', status: 'Esterilizado/a', personality: 'Independiente y observador. Disfruta de su propio espacio pero busca caricias cuando quiere.', imageId: 'cat5', story: 'Oreo tuvo un dueño que no podía cuidarlo más. Es un gato sabio que sabe lo que quiere: un hogar tranquilo y mucho respeto.'},
+  { name: 'Cosmo', age: '1.5 años', status: 'Esterilizado/a', personality: 'Un gato cósmico con un pelaje único. Es muy hablador y te seguirá a todas partes.', imageId: 'cat6', story: 'Cosmo apareció en la puerta de una voluntaria una noche de estrellas. Parece que bajó del cielo para llenar de alegría un hogar.' },
+  { name: 'Cleo', age: '5 años', status: 'Esterilizado/a', personality: 'Una reina egipcia en cuerpo de gata. Elegante, distinguida y amante del lujo y las siestas.', imageId: 'cat7', story: 'Cleo fue rescatada de una situación de acaparamiento. Merece un palacio donde ser la reina indiscutible y recibir todas las atenciones.' },
+  { name: 'Felix', age: '6 meses', status: 'Vacunado/a', personality: 'Un torbellino de patas y pelos. No hay juguete que se le resista ni rincón que no explore.', imageId: 'cat8', story: 'Felix fue el único superviviente de una camada encontrada en la calle. Su vitalidad es un testamento a sus ganas de vivir.' },
 ];
 
 export const adoptionSteps = [
-    { step: 1, title: 'Conoce al animal', description: 'Visita nuestro refugio o agenda una videollamada para conocer a tu posible nuevo compañero.', icon: Search },
-    { step: 2, title: 'Llena la solicitud', description: 'Completa nuestro formulario de adopción para que conozcamos más de ti y tu estilo de vida.', icon: FileText },
-    { step: 3, title: 'Visita al hogar', description: 'Realizamos una visita a tu hogar para asegurarnos que es el lugar adecuado para el gatito.', icon: Home },
-    { step: 4, title: 'Firma de contrato', description: 'Firmamos un contrato de adopción donde te comprometes a cuidar del animal.', icon: Award },
+    { step: 1, title: 'Busca tu match', description: 'Explora los perfiles de nuestros gatitos y encuentra a tu compañero ideal.', icon: Search },
+    { step: 2, title: 'Completa el formulario', description: 'Llena una solicitud contándonos sobre ti y el hogar que ofreces.', icon: FileText },
+    { step: 3, title: 'Visita y conoce', description: 'Coordinamos una visita para que interactúes con el gatito y veamos si hay química.', icon: Heart },
+    { step: 4, title: 'Adopción responsable', description: 'Firmamos un acuerdo de adopción y te acompañamos en la adaptación.', icon: Award },
 ];
 
 export const helpMethods = [

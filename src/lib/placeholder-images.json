@@ -31,6 +31,30 @@
       "imageHint": "curious kitten"
     },
     {
+      "id": "cat5",
+      "description": "An independent and observant black and white cat named Oreo.",
+      "imageUrl": "https://images.unsplash.com/photo-1506755855567-927902a43690?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMGFuZCUyMHdoaXRlJTIwY2F0fGVufDB8fHx8MTc3MjE5MTA2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black white cat"
+    },
+    {
+      "id": "cat6",
+      "description": "A chatty Siamese cat named Cosmo.",
+      "imageUrl": "https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxTaWFtZXNlJTIwY2F0fGVufDB8fHx8MTc3MjE5MTA4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "siamese cat"
+    },
+    {
+      "id": "cat7",
+      "description": "An elegant gray cat named Cleo, queen of the house.",
+      "imageUrl": "https://images.unsplash.com/photo-1511044568932-338cba0ad803?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZ3JheSUyMGNhdHxlbnwwfHx8fDE3NzIxOTEyNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant gray cat"
+    },
+    {
+      "id": "cat8",
+      "description": "A playful black kitten named Felix.",
+      "imageUrl": "https://images.unsplash.com/photo-1595433367427-0922b5825150?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5ZnVsJTIwYmxhY2slMjBraXR0ZW58ZW58MHx8fHwxNzcyMTkxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playful black kitten"
+    },
+    {
       "id": "qrCode",
       "description": "A sample QR code for donations.",
       "imageUrl": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxRUiUyMGNvZGV8ZW58MHx8fHwxNzcwNzM3MjA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
