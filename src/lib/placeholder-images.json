@@ -149,6 +149,18 @@
       "description": "Gato siamés sentado frente a una ventana",
       "imageUrl": "https://images.unsplash.com/photo-1617471350654-38a41635839a?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "siamese cat window"
+    },
+    {
+      "id": "contact-cat",
+      "description": "A cute tabby kitten looking up.",
+      "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "tabby kitten"
+    },
+    {
+      "id": "world-map",
+      "description": "A world map with a gritty, textured look.",
+      "imageUrl": "https://images.unsplash.com/photo-1564042137943-5f11a76e0a92?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "world map"
     }
   ]
 }
