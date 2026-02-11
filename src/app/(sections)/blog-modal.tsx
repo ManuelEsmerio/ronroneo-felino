@@ -35,12 +35,12 @@ export default function BlogModal({ post, isOpen, onClose }: BlogModalProps) {
               data-ai-hint={postImage.imageHint}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+            <DialogHeader className="p-8 absolute bottom-0">
+              <span className="text-primary font-bold text-sm">{post.category}</span>
+              <DialogTitle className="text-white text-4xl font-extrabold">{post.title}</DialogTitle>
+            </DialogHeader>
           </div>
         )}
-        <DialogHeader className="p-8 absolute bottom-0">
-          <span className="text-primary font-bold text-sm">{post.category}</span>
-          <DialogTitle className="text-white text-4xl font-extrabold">{post.title}</DialogTitle>
-        </DialogHeader>
         <div className="p-8">
             <div className="flex items-center gap-6 text-slate-500 dark:text-slate-400 text-sm mb-8">
                 <span className="flex items-center gap-2">
