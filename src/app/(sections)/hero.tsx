@@ -31,7 +31,7 @@ export default function Hero() {
               size="lg"
               className="px-8 py-4 text-lg h-auto rounded-full shadow-xl shadow-primary/25 hover:shadow-2xl hover:-translate-y-1 transition-all"
             >
-              <Link href="#donar">
+              <Link href="/support">
                 <Heart className="h-5 w-5 mr-2" />
                 Quiero ayudar
               </Link>
@@ -42,7 +42,7 @@ export default function Hero() {
               size="lg"
               className="bg-white dark:bg-slate-800 px-8 py-4 text-lg h-auto rounded-full border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-all"
             >
-              <Link href="#como-apoyar">Conocer más</Link>
+              <Link href="/support">Conocer más</Link>
             </Button>
           </div>
         </div>

@@ -36,7 +36,7 @@ export default function AdoptionProcess() {
         </div>
         <div className="mt-12 text-center">
           <Button asChild size="lg" className="font-headline text-xl">
-            <Link href="#adopcion">
+            <Link href="/adoption">
                 <Heart className="mr-2 h-5 w-5" />
                 Quiero Adoptar
             </Link>

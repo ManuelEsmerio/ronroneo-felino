@@ -22,11 +22,11 @@ export type Cat = {
 };
 
 export const navLinks = [
-  { href: '#inicio', label: 'Inicio' },
-  { href: '#sobre-nosotros', label: 'Sobre Nosotros' },
-  { href: '#adopcion', label: 'Adopción' },
-  { href: '#como-apoyar', label: 'Cómo Apoyar' },
-  { href: '#blog', label: 'Blog' },
+  { href: '/about-us', label: 'Sobre Nosotros' },
+  { href: '/adoption', label: 'Adopción' },
+  { href: '/support', label: 'Cómo Apoyar' },
+  { href: '/blog', label: 'Blog' },
+  { href: '/contact', label: 'Contacto' },
 ];
 
 export const aboutStats = [
@@ -60,7 +60,7 @@ export const helpMethods = [
     title: 'Donar Alimento',
     description:
       'Recibimos alimento seco y húmedo de calidad para gatitos y gatos adultos. Es el pilar de su salud.',
-    link: '#donar',
+    link: '/support',
     linkText: 'Ver opciones de donación',
     colorClass: 'bg-primary/10 text-primary',
   },
@@ -69,7 +69,7 @@ export const helpMethods = [
     title: 'Gastos Médicos',
     description:
       'Muchos gatitos llegan con sarna, parásitos o enfermedades. Tu donación paga sus curaciones.',
-    link: '#donar',
+    link: '/support',
     linkText: 'Apadrinar un tratamiento',
     colorClass:
       'bg-blue-100 dark:bg-blue-900/30 text-blue-500 dark:text-blue-400',
@@ -79,7 +79,7 @@ export const helpMethods = [
     title: 'Hogar Temporal',
     description:
       'Si no puedes adoptar, puedes abrir tu casa por unas semanas mientras les buscamos familia.',
-    link: '#contacto',
+    link: '/contact',
     linkText: 'Quiero ser tránsito',
     colorClass:
       'bg-amber-100 dark:bg-amber-900/30 text-amber-500 dark:text-amber-400',
@@ -88,8 +88,8 @@ export const helpMethods = [
     icon: HeartHandshake,
     title: 'Voluntariado',
     description:
-      'Ayúdanos con la limpieza, el cepillado, traslados y a darles amor y socialización a los gatitos.',
-    link: '#contacto',
+      'Ayúdanos con tareas como la limpieza, cambiar arena, lavar platos, cepillado, y darles amor y socialización.',
+    link: '/contact',
     linkText: 'Quiero ser voluntario',
     colorClass:
       'bg-purple-100 dark:bg-purple-900/30 text-purple-500 dark:text-purple-400',
@@ -104,10 +104,10 @@ export const socialLinks = {
 };
 
 export const footerNavLinks = [
-    { href: '#adopcion', label: 'Adoptar' },
-    { href: '#blog', label: 'Blog' },
-    { href: '#como-apoyar', label: 'Apoyar' },
-    { href: '#contacto', label: 'Contacto' },
+    { href: '/adoption', label: 'Adoptar' },
+    { href: '/blog', label: 'Blog' },
+    { href: '/support', label: 'Apoyar' },
+    { href: '/contact', label: 'Contacto' },
 ];
 
 export const blogPosts = [
