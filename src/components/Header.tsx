@@ -42,7 +42,7 @@ export default function Header() {
           ))}
           <ThemeToggle />
           <Button asChild className="bg-primary text-white px-6 py-2.5 rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
-            <Link href="#donar">Quiero ayudar</Link>
+            <Link href="#contacto">Contacto</Link>
           </Button>
         </nav>
 
@@ -68,7 +68,7 @@ export default function Header() {
                 </Link>
               </SheetHeader>
               <nav className="mt-8 flex flex-col gap-6">
-                {[...navLinks, { href: '#donar', label: 'Quiero ayudar' }].map((link) => (
+                {[...navLinks, { href: '#contacto', label: 'Contacto' }].map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}

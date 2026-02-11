@@ -11,20 +11,20 @@ export default function AdoptionProcess() {
             Nuestro Proceso de Adopción
           </h2>
           <p className="mt-2 text-lg text-muted-foreground">
-            En tres simples pasos, puedes cambiar una vida para siempre.
+            En cuatro simples pasos, puedes cambiar una vida para siempre.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           {adoptionSteps.map((step) => (
             <Card key={step.step} className="text-center">
               <CardHeader>
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground">
-                  <step.icon className="h-8 w-8" />
+                  <span className="text-2xl font-bold">{step.step}</span>
                 </div>
               </CardHeader>
               <CardContent>
                 <CardTitle className="font-headline text-2xl">
-                  {step.step}. {step.title}
+                  {step.title}
                 </CardTitle>
                 <p className="mt-2 text-muted-foreground">{step.description}</p>
               </CardContent>

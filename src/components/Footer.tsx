@@ -53,7 +53,7 @@ export default function Footer() {
             <h4 className="font-bold mb-6">Navegación</h4>
             <ul className="space-y-4 text-slate-600 dark:text-slate-400">
               {footerNavLinks.map((link) => (
-                <li key={link.href}>
+                <li key={link.label}>
                   <Link
                     href={link.href}
                     className="hover:text-primary transition-colors"
