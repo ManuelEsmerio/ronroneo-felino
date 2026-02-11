@@ -1,16 +1,13 @@
 'use client';
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import Image from 'next/image';
 import {
   ArrowRight,
   Bookmark,
-  Check,
   ChevronLeft,
   ChevronRight,
   Clock,
-  Mail,
   MessageCircle,
-  Search,
   Sparkles,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -20,7 +17,6 @@ import {
   CardFooter,
   CardHeader,
 } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
 import {
   Select,
   SelectContent,
@@ -32,13 +28,14 @@ import { blogPosts, type BlogPost } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { cn } from '@/lib/utils';
 import BlogModal from '../(sections)/blog-modal';
-import { Progress } from '@/components/ui/progress';
 
 type Category = 'Todas' | 'Finales Felices' | 'Consejos de Salud';
+const POSTS_PER_PAGE = 6;
 
 export default function BlogPage() {
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
   const [activeCategory, setActiveCategory] = useState<Category>('Todas');
+  const [currentPage, setCurrentPage] = useState(1);
 
   const handlePostClick = (post: BlogPost) => {
     setSelectedPost(post);
@@ -47,20 +44,63 @@ export default function BlogPage() {
   const handleCloseModal = () => {
     setSelectedPost(null);
   };
+  
+  const handleCategoryChange = (category: Category) => {
+    setActiveCategory(category);
+    setCurrentPage(1);
+  };
+  
+  const handlePageChange = (page: number) => {
+    if (page > 0 && page <= totalPages) {
+      setCurrentPage(page);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
 
   const featuredPost = blogPosts.find((post) => post.featured);
-  const otherPosts = blogPosts.filter(
-    (post) =>
-      !post.featured &&
-      post.category !== 'Transparencia' &&
-      (activeCategory === 'Todas' || post.category === activeCategory)
-  );
+
+  const filteredPosts = useMemo(() => {
+    return blogPosts.filter(
+      (post) =>
+        !post.featured &&
+        (activeCategory === 'Todas' || post.category === activeCategory)
+    );
+  }, [activeCategory]);
+
+  const totalPages = Math.ceil(filteredPosts.length / POSTS_PER_PAGE);
+
+  const paginatedPosts = useMemo(() => {
+    return filteredPosts.slice(
+      (currentPage - 1) * POSTS_PER_PAGE,
+      currentPage * POSTS_PER_PAGE
+    );
+  }, [currentPage, filteredPosts]);
+  
 
   const categories: Category[] = ['Todas', 'Finales Felices', 'Consejos de Salud'];
 
   const featuredImage = PlaceHolderImages.find(
     (img) => img.id === featuredPost?.imageId
   );
+  
+    const getPaginationButtons = () => {
+    const pageNumbers: (string | number)[] = [];
+    if (totalPages <= 5) {
+      for (let i = 1; i <= totalPages; i++) {
+        pageNumbers.push(i);
+      }
+    } else {
+      if (currentPage <= 3) {
+        pageNumbers.push(1, 2, 3, '...', totalPages);
+      } else if (currentPage >= totalPages - 2) {
+        pageNumbers.push(1, '...', totalPages - 2, totalPages - 1, totalPages);
+      } else {
+        pageNumbers.push(1, '...', currentPage - 1, currentPage, currentPage + 1, '...', totalPages);
+      }
+    }
+    return pageNumbers;
+  }
+
 
   return (
     <>
@@ -122,7 +162,7 @@ export default function BlogPage() {
               {categories.map((category) => (
                 <Button
                   key={category}
-                  onClick={() => setActiveCategory(category)}
+                  onClick={() => handleCategoryChange(category)}
                   variant={activeCategory === category ? 'default' : 'outline'}
                   className={cn('rounded-full font-bold text-sm transition-all px-6 py-2.5 h-auto',
                     activeCategory !== category && 'bg-white dark:bg-white/5 border-primary/20 hover:border-primary text-slate-600 dark:text-slate-300'
@@ -147,32 +187,61 @@ export default function BlogPage() {
           </div>
         </section>
 
-        <div className="masonry-grid gap-8">
-          {otherPosts.map((post) => (
-            <div
-              key={post.id}
-              className="masonry-item"
-              onClick={() => handlePostClick(post)}
-            >
-              <BlogCard post={post} />
-            </div>
-          ))}
-        </div>
+        {paginatedPosts.length > 0 ? (
+          <div className="masonry-grid gap-8">
+            {paginatedPosts.map((post) => (
+              <div
+                key={post.id}
+                className="masonry-item"
+                onClick={() => handlePostClick(post)}
+              >
+                <BlogCard post={post} />
+              </div>
+            ))}
+          </div>
+        ) : (
+          <div className="text-center py-16">
+            <p className="text-2xl font-bold text-slate-700 dark:text-slate-300 mb-2">
+              No se encontraron publicaciones
+            </p>
+            <p className="text-slate-500">
+              Intenta seleccionar otra categoría.
+            </p>
+          </div>
+        )}
 
-        <div className="flex justify-center mt-12 mb-20">
-          <nav className="flex items-center gap-2">
-            <Button variant="ghost" size="icon" className="border border-primary/20 text-slate-400 hover:text-primary">
-              <ChevronLeft />
-            </Button>
-            <Button size="icon" className="font-bold">1</Button>
-            <Button variant="ghost" size="icon" className="border border-primary/20 text-slate-500 hover:text-primary">2</Button>
-            <Button variant="ghost" size="icon" className="border border-primary/20 text-slate-500 hover:text-primary">3</Button>
-            <span className="px-2 text-slate-400">...</span>
-            <Button variant="ghost" size="icon" className="border border-primary/20 text-slate-400 hover:text-primary">
-              <ChevronRight />
-            </Button>
-          </nav>
-        </div>
+        {totalPages > 1 && (
+            <div className="flex justify-center mt-12 mb-20">
+            <nav className="flex items-center gap-2">
+                <Button variant="ghost" size="icon" className="border border-primary/20 text-slate-400 hover:text-primary" onClick={() => handlePageChange(currentPage - 1)} disabled={currentPage === 1}>
+                <ChevronLeft />
+                </Button>
+                
+                {getPaginationButtons().map((page, index) =>
+                    typeof page === 'number' ? (
+                    <Button
+                        key={index}
+                        size="icon"
+                        onClick={() => handlePageChange(page)}
+                        variant={currentPage === page ? 'default' : 'ghost'}
+                        className={cn(
+                        'font-bold',
+                        currentPage !== page && 'border border-primary/20 text-slate-500 hover:text-primary'
+                        )}
+                    >
+                        {page}
+                    </Button>
+                    ) : (
+                    <span key={index} className="w-10 h-10 flex items-center justify-center text-slate-400">...</span>
+                    )
+                )}
+
+                <Button variant="ghost" size="icon" className="border border-primary/20 text-slate-400 hover:text-primary" onClick={() => handlePageChange(currentPage + 1)} disabled={currentPage === totalPages}>
+                <ChevronRight />
+                </Button>
+            </nav>
+            </div>
+        )}
 
         <section className="bg-slate-900 dark:bg-black rounded-xl p-8 md:p-16 relative overflow-hidden">
           <div className="relative z-10 grid md:grid-cols-2 gap-12 items-center">
@@ -186,7 +255,7 @@ export default function BlogPage() {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Input
+              <input
                 type="email"
                 placeholder="Tu correo electrónico"
                 className="flex-1 px-6 py-4 rounded-full bg-white/10 border border-white/20 text-white placeholder:text-slate-500 focus:ring-2 focus:ring-primary focus:border-transparent outline-none h-auto"
