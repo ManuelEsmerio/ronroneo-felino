@@ -7,54 +7,6 @@
       "imageHint": "cute kitten"
     },
     {
-      "id": "cat1",
-      "description": "A playful orange tabby kitten named Mochi.",
-      "imageUrl": "https://images.unsplash.com/photo-1574144611937-0df059b5ef3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcmFuZ2UlMjBraXR0ZW58ZW58MHx8fHwxNzcxNTYyMDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "orange kitten"
-    },
-    {
-      "id": "cat2",
-      "description": "A shy but sweet calico kitten named Luna.",
-      "imageUrl": "https://images.unsplash.com/photo-1596854273338-cbf078ec7071?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWxpY28lMjBraXR0ZW58ZW58MHx8fHwxNzcxNTYyMDU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "calico kitten"
-    },
-    {
-      "id": "cat3",
-      "description": "A majestic long-haired cat named Simba.",
-      "imageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWplc3RpYyUyMGNhdHxlbnwwfHx8fDE3NzE1NjIwODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "majestic cat"
-    },
-    {
-      "id": "cat4",
-      "description": "A curious and adventurous tabby kitten named Nala.",
-      "imageUrl": "https://images.unsplash.com/photo-1533738363-b7f9a261e36c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXJpb3VzJTIwa2l0dGVufGVufDB8fHx8MTc3MTU2MjEwMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "curious kitten"
-    },
-    {
-      "id": "cat5",
-      "description": "An independent and observant black and white cat named Oreo.",
-      "imageUrl": "https://images.unsplash.com/photo-1506755855567-927902a43690?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGFjayUyMGFuZCUyMHdoaXRlJTIwY2F0fGVufDB8fHx8MTc3MjE5MTA2MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "black white cat"
-    },
-    {
-      "id": "cat6",
-      "description": "A chatty Siamese cat named Cosmo.",
-      "imageUrl": "https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxTaWFtZXNlJTIwY2F0fGVufDB8fHx8MTc3MjE5MTA4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "siamese cat"
-    },
-    {
-      "id": "cat7",
-      "description": "An elegant gray cat named Cleo, queen of the house.",
-      "imageUrl": "https://images.unsplash.com/photo-1511044568932-338cba0ad803?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZ3JheSUyMGNhdHxlbnwwfHx8fDE3NzIxOTEyNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "elegant gray cat"
-    },
-    {
-      "id": "cat8",
-      "description": "A playful black kitten named Felix.",
-      "imageUrl": "https://images.unsplash.com/photo-1595433367427-0922b5825150?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGF5ZnVsJTIwYmxhY2slMjBraXR0ZW58ZW58MHx8fHwxNzcyMTkxMjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "playful black kitten"
-    },
-    {
       "id": "qrCode",
       "description": "A sample QR code for donations.",
       "imageUrl": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxRUiUyMGNvZGV8ZW58MHx8fHwxNzcwNzM3MjA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -143,6 +95,42 @@
       "description": "Heartwarming photo of a kitten being gently petted",
       "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAUV7dayfAnXzRTGLdLcX-9q_dgp5pHUCdCvflFuP7N_O1-nw844WPMZ3fmAta1TINULlOyU1iF210RmqIoVYPO4cvW-Oe0YfOu-PFvlL03Umqxxg0YkV9UuXKHqF0GNOHC6hUBj0vmvL8R1ByqCke0-y73GaZ1FHsoFo1CNDfW8A0oPEq84W4dn1qW2xRoCKBamwCRZDpHHH_YHXnjxz9ZwF2OPUCRfHYmxgJdW_kgXmasW8A6s544vx_EahukGof8fUpENDF5QA",
       "imageHint": "kitten petted"
+    },
+    {
+      "id": "luna-adopt",
+      "description": "Un gato negro con ojos brillantes mirando a la cámara",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDBjQ9nvGAkCUphKYWKuHOKrz2io8xJZYXL_op-KmHOCeu21r3_xJe0s0lWI2v1XvD_QqJTItKhXH9KDM7ReHwWFXBojYeZ4XuCzK4KtxKy-X694H_HWTT16hULWtOwPG_rdDhN3Bis-n_Yq0rWNByQZ-mu9ROZTwAX3IiEYpx0JDquy6C7Rb9tbb3KY18awiMVurgvU_GjY-CL9iZ38hw87AfLvzQEDSpE0RC34QUq_GFqbiLgI-a14PflHZ6-oL5q3Ym3FKkNuA",
+      "imageHint": "black cat"
+    },
+    {
+      "id": "simba-adopt",
+      "description": "Un gato atigrado naranja bostezando cómodamente",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDUynYqs11quNlilq7TCUTruG75pLNPq3ZRLQWqS15Xezzi_HL0mjOs-qRw3uZNjJXqvpeRDAkv1y-jfUcYBWtOhxE9Ic_4iVh9uyiQqryEflkwbovxdJoEwqnEcoK1XvEJ-ZT3nSVnvJZv-02vhC5i6rHA9LPSy9QmMGxceaYPAQZrV6leZgtaB79baNOcXTvywGhw4Y8JQ1Luin0hLTO8Z8UkMdthxQSRYEzStNLX5ihTihw4BePQa17WI-pXjhKtLDwxOVVoYw",
+      "imageHint": "orange cat"
+    },
+    {
+      "id": "mochi-adopt",
+      "description": "Un gato gris de pelo largo con ojos azules",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAxdz79perzsxRcHy8MIbXPbWYxLqsRZ1T9FW1pArG9muo9PeO5Bzi6pHBos2jv69GkXqvNogmkZG3-OCi8YnWOpNdJHx5-8cQcx7G3MBtubpXfh0IhNTfzX-WiI47DZTigj9XUs7sZgEI66SP5LRAWF9J2RsY3zTFDiyL5yko0qlnwEhS7Xs70PVxW9Xd1UyDe_OICXjVwu8xVF65FGVPX0nJU-vzqpc-665gvdInw32CWnVBVVaOTcpKEscgevw7-FlVzEKGKDw",
+      "imageHint": "gray cat"
+    },
+    {
+      "id": "felix-adopt",
+      "description": "Un gato blanco y negro sentado elegantemente",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD1kxT9w3_AMQz0SGB8yj0-KvVE1oP05EGGxO-CykR5MggjcfiGl4XIR24QgvW0her7tdmQcExWg47HPmUpc9sfgyNxr8F6TWAIXmaZkPALNffIIH6Dfe0_hQ1GkMIPWx5P0OYd8Za9vL15GfhtR-rlCl4IgcVHy9veeIzfaxb3mouXIMMOiA-zwdIbtu_KtLzmDkn0RQl2Dj54viJFzO4m7jDBIm_4d0sOZofIvWud4hY-LJkeD4h6ZvnDPvY92aG2052xAQLA_g",
+      "imageHint": "black white cat"
+    },
+    {
+      "id": "pipa-adopt",
+      "description": "Un gatito calicó jugando con una cuerda",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBHIXafCWEvSDuorZCAHnQTltoo-SQiBs-Ago_oQKfTO0pDMKttbPHP6XEtQtQKdNnCBHMliiZUrZ2N4ieSGqcz20KCFcxEN-YAnBhWI-d7paiQNd4tpmZ5FkJiYhyGgd47FqutvEfizucoUV5iwBAytFwncyp2_9yhqUG-QURdUNDwkEa9H4Uw3XMKagVn_mGnj1E3wp6wofEorA89xNRVZRSiHIJkyXtv8nDfrXxw4T7WzSRQ9b5QNYkOeIl4-_qIOArpz8EFhQ",
+      "imageHint": "calico kitten playing"
+    },
+    {
+      "id": "oliver-adopt",
+      "description": "Gato siamés sentado frente a una ventana",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD-D1AR61GHsWtvq1og4RmDXR487XknYnhRJhgZrzB5uptCGUAptYcdRyoa6MT9bv4G-c9uY4a-NZxZXrfptDpUUaCItnfc-2RmKPLHUHIctbL2VheBd-4uULK-XNAq6VLEb-blZfutXih65Je31swJ4GVvqsWKFS_cjQQCjRJbwHyzNVdeFl2z77SxAmRgnMz0FzfdAPH_LewwRWxlJGEcOI7hNi0nhVolKIYhl9L--drWk3p-0Eoz-sJU7LBjavmDvF-C9YFvQA",
+      "imageHint": "siamese cat window"
     }
   ]
 }

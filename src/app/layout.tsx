@@ -21,10 +21,17 @@ export default function RootLayout({
     <html lang="es" className="scroll-smooth" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
       </head>
-      <body className="antialiased font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100">
+      <body className="antialiased font-body bg-background text-slate-800 dark:text-slate-100">
         <ThemeProvider
           attribute="class"
           defaultTheme="light"
@@ -34,6 +41,9 @@ export default function RootLayout({
             <Header />
             <main className="flex-1">{children}</main>
             <Footer />
+          </div>
+          <div className="fixed bottom-6 right-6 z-50">
+            <ThemeToggle />
           </div>
           <Toaster />
         </ThemeProvider>

@@ -1,48 +1,39 @@
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { adoptionSteps } from '@/lib/data';
-import Link from 'next/link';
-import { Heart } from 'lucide-react';
-
+import { adoptionSidebarSteps } from '@/lib/data';
 
 export default function AdoptionProcess() {
   return (
-    <section id="proceso-adopcion" className="py-16 md:py-24">
-      <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center mb-12">
-          <h2 className="font-headline text-4xl font-bold text-primary">
-            Nuestro Proceso de Adopción
-          </h2>
-          <p className="mt-2 text-lg text-muted-foreground">
-            En cuatro simples pasos, puedes cambiar una vida para siempre.
-          </p>
-        </div>
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {adoptionSteps.map((step) => (
-            <Card key={step.step} className="text-center">
-              <CardHeader>
-                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground">
-                  <step.icon className="h-8 w-8" />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <CardTitle className="font-headline text-2xl">
-                  {step.title}
-                </CardTitle>
-                <p className="mt-2 text-muted-foreground">{step.description}</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-        <div className="mt-12 text-center">
-          <Button asChild size="lg" className="font-headline text-xl">
-            <Link href="/adoption">
-                <Heart className="mr-2 h-5 w-5" />
-                Quiero Adoptar
-            </Link>
-          </Button>
-        </div>
+    <div className="sticky top-28 bg-primary/5 dark:bg-primary/10 rounded-xl p-8 border border-primary/20">
+      <h2 className="text-2xl font-extrabold text-slate-900 dark:text-white mb-8">
+        Proceso de Adopción
+      </h2>
+      <div className="space-y-10 relative">
+        <div className="absolute left-6 top-4 bottom-4 w-0.5 bg-primary/20"></div>
+        {adoptionSidebarSteps.map((step) => (
+          <div key={step.title} className="relative flex gap-4">
+            <div className="z-10 w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0 shadow-lg shadow-primary/30">
+              <step.icon className="h-6 w-6 text-slate-900" />
+            </div>
+            <div>
+              <h4 className="font-bold text-slate-900 dark:text-white text-lg">
+                {step.title}
+              </h4>
+              <p className="text-sm text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
+                {step.description}
+              </p>
+            </div>
+          </div>
+        ))}
       </div>
-    </section>
+      <div className="mt-12 bg-white dark:bg-slate-900 p-6 rounded-xl border border-primary/10 text-center">
+        <p className="text-sm font-medium text-slate-500 mb-4">¿Tienes dudas?</p>
+        <Button
+          variant="outline"
+          className="w-full border-2 border-primary text-emerald-800 dark:text-primary font-bold py-3 h-auto rounded-full hover:bg-primary hover:text-white transition-all"
+        >
+          Leer FAQs
+        </Button>
+      </div>
+    </div>
   );
 }
