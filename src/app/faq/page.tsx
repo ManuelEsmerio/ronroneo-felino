@@ -14,7 +14,7 @@ const faqs = [
   {
     question: '¿Todos los gatos están esterilizados y vacunados?',
     answer:
-      'Sí, todos nuestros gatos adultos se entregan esterilizados y con su esquema de vacunación al día. Los cachorros que son demasiado jóvenes para ser esterilizados se entregan con un compromiso de esterilización que debe cumplirse a los 6 meses de edad.',
+      'No todos. Hacemos nuestro mayor esfuerzo, con los recursos disponibles, para esterilizarlos y mantenerlos vacunados. Sin embargo, debido a la limitada ayuda que recibimos, en algunos casos no nos es posible hacerlo antes de su adopción.',
   },
   {
     question: '¿Qué necesito para adoptar?',
@@ -34,7 +34,7 @@ const faqs = [
   {
     question: '¿Pueden enviarme el gato a otra ciudad?',
     answer:
-      'Actualmente, solo realizamos adopciones dentro de la Ciudad de México y sus alrededores para poder realizar un seguimiento adecuado. No realizamos envíos a otras ciudades o países.',
+      'Actualmente, solo realizamos adopciones dentro de Tequila, Jalisco y sus alrededores, con el fin de dar un seguimiento responsable a cada adopción. Por el momento, no realizamos envíos a otras ciudades ni a otros países.',
   },
 ];
 
