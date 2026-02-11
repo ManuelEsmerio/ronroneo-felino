@@ -13,19 +13,37 @@
       "imageHint": "QR code"
     },
     {
-      "id": "blog1",
-      "description": "A cat looking out a window, representing its past life.",
-      "imageUrl": "https://images.unsplash.com/photo-1494256997604-768d1f608cac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXQlMjB3aW5kb3d8ZW58MHx8fHwxNzcxNTYyMTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cat window"
+      "id": "blog-milo",
+      "description": "Fluffy ginger cat resting peacefully in sun",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAd0CqAQyP8KlQnqM7D6eQadmWp9z87Y4kSYg0SeKtQzbWvNilgjxD_uF7YVPl01Cnli3aOivbQDq1AcByvdVvsabc-wOFWmHEA9kxObcyfGyVH_TlstsvebwJMsY4b5KPymisBt3ZyZP_4suf3wlwZBjDApp0iseSTYM7dx5ADxPIaTEdbKGXi0-7tX8p989_im_fmAy-Kug3_iVlKWFeQ2dy7BaT-O2L6ku_5j0KyzS9bGyYffvMB12DckHeUyz0-Fi7eA8bHRw",
+      "imageHint": "ginger cat sun"
     },
     {
-      "id": "blog2",
-      "description": "A person gently petting a cat, symbolizing the bond with a new owner.",
-      "imageUrl": "https://images.unsplash.com/photo-1532386236358-a33d8a9434e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXR0aW5nJTIwY2F0fGVufDB8fHx8fDE3NzE1NjIxNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "petting cat"
+      "id": "blog-vet",
+      "description": "Vet examining a cat close up",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBqQaKYLxVuWDAk4jghaWAKAG_iL2vkeb9OE-LjQhDJqrNiQwrXyXHwQHnHwLTRFfF-7mcWkLKnPcSvvCF_3QNyarRE92eB5zZf2OpIf9BGoEM5LWxofywoWT17_fHdsppENrnTDNAFozttx552UkmijMS5_5dD5x5jP-G0ulGbjQNhtEsOu-IogAkd7Hg5e2H6cF3fMuLkUqFVFd_v86gPUWQ3EvZZDY7rgA1gM-DCWC0qldNAlPWub1vqGZXUjwvpUxpT8EUzjA",
+      "imageHint": "vet cat"
     },
     {
-      "id": "blog3",
+      "id": "blog-luna-story",
+      "description": "Happy grey cat wearing a yellow collar",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCxrKQCvwOmHkN6ArSqb6P2g31-4sl5DOsGQL6pQrvpbyLu-0xPRpE3vK5iAychqJumarwra3O7XIh4hYsYNw35rDQa16HfosstpgkhCk_nJ_XuCydhPe99qdVoA50tzFfIJScQsm1bKWSeuAJ_pELCFJyKcbctnlIM3Mcdfp9vgjDjxJV2D7iQZhq1FcuL1acQf1MqEl4n6zphi4BYSByPnNuz70AdI8MytjuF9upepL-u0nzoIOwv-jN7XA223kzab2wpmUqM-A",
+      "imageHint": "grey cat"
+    },
+    {
+      "id": "blog-estimulacion",
+      "description": "Cat playing with a toy",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBQcL03rxJnjk8XL39Qhw8NkSSYot0Ktu-OwHPuT-Ike9NBq1tRWIdWOpvlfIxrYMqp0kgV8sCmuYrOKgVVlbRkPsSJZZ7K82LYF-gFXDnqnyiawMp5lK6dNwBOHzS7Mt6Jvm6yna78tE67b67oq_pxy69PBtd_izdjDFaG9pdkk9NQy9rZARCEjrcYT_kd7XEMmCZVeabXfrTrX5SDLqNIoQ_CreTRnSvyg4mtWDEyY2u3rMuklO9XmCwpRrp2LJe43liOEbGAPA",
+      "imageHint": "cat playing"
+    },
+    {
+      "id": "blog-senior",
+      "description": "Calico cat looking curious",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCTyxANaEKrh0EjZUzzOLcmjcH2E2TCq_fFod0QFNyFpXsC00G3F738iPHMzZvoo27Wb-4Nczw-AmlhG9rGedpoj2hiu2ORSJl_9jkgCNrep_TcepexZ_8Z6zUwVjjAFHA7asgxfjZZf5a6bAS3c2Say_l7XWcNXgfx_4oNZ2KTmBEXQrKVNXI7q6e7veatMZ01rTZ5EF2gZQvydFFUBHFhVt77ximL3Vg8RvtP8wLYfP2LizsQU9rYwWeNl4aeHQbchz0fcN6UiQ",
+      "imageHint": "calico cat"
+    },
+    {
+      "id": "blog-sterilization",
       "description": "A happy cat resting comfortably on a sofa in a home environment.",
       "imageUrl": "https://images.unsplash.com/photo-1592194991134-92e2c0a9e94e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGNhdHxlbnwwfHx8fDE3NzE1NjIxODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "happy cat"
@@ -33,25 +51,25 @@
     {
       "id": "volunteer-ana",
       "description": "Portrait of Ana Pérez",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDMizm2OXbpn4pWYGL7AUHP804RYm014xPW5jecnnnDylDOxV6JI3hNQ8SGs5GuTstFiUUc6oYAbJJrj629VlaNscdFETvh3_HiCrzpBamW-mgbifC-H7IjMGlGLZ_6OtZ5QiUNyypdBZO9WCOUBA2BxsCIqBEahnjkmxSDr3K3-P4Zgin-1lnTL8UFjHtRze5MB7SfkLWbdHKPKIhCKkUwF5i8mRxFsN9DijYy1oUUPI_7OzfW1wD-cvYwajJ8V0pNuEgwzw3Y9A",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "woman portrait"
     },
     {
       "id": "volunteer-carlos",
       "description": "Portrait of Carlos Gómez",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAx5KSVoZlT8wsahyHcSm4XsgMu0PfvObZAFl1liT0itO1mHE9Y3Yt_UN2D0Hl_DRvzxWlQVonLJwToOpvyWyBv3zUgUybtfKxX1pBF60jcsslx6xuZAwWFYfYuUFFN20zLVjGDgHK-j_CDkhU4JXDK9D4_IGp4k8sOyZog-jlIjuvcFXRL3kymp2kQVp05KlfNlKm3oZaNncfJA2AuxpdYM9k3T2RD56e8iMoWvKXiDKSbW4uvo0PUDYzOhCsURHpvPLHy_vWsNg",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "man portrait"
     },
     {
       "id": "volunteer-luisa",
       "description": "Portrait of Luisa Fernández",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD0teyKtU-T650ZihkES79no3A4U7wrSsFVtvEAVHminHz_vfh3hsQBS1Ujg03MrRC9uFShfDBtUq7FjnbNRcFTJX1ddb4QjL2SCUQPP7BmCZ3vgYxVp6JOsdyTxs1a8Ihj8GURhPx4Rgil9EALm-YsksbvJ0UnEJmnn-dn9RIOS4fEkCrB2G2NmjIYi8D3D0qARjc_14Jd2IZq3lIvE5Q9VcjWBK0xLCvliD2jo-aIyR04ZXEPZFIEZEOvWQclNYurPXPnodetBw",
+      "imageUrl": "https://images.unsplash.com/photo-1554151228-14d9def656e4?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "woman portrait"
     },
     {
       "id": "volunteer-javier",
       "description": "Portrait of Javier Rodríguez",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCpHnWhVxGsmZbXrE_KYCPdcSHEcCOmV7GIxq9-owOj3BHDuwDMEJnEBEEEN5qc7LBANLFRduTTVQtOquM43OZDkieYwW8Idq36UX-wWtLxMezqUnEHIm9Fow_kCAzDh9ZVb9U_fGyyxC4a-rwxvkBZ6H0PKKomC-yV34vn_hpz3mNvWC6kEaeIMnuSqJWIr5-ZNyZDHAfPG3MzlusUl-hCGro4ngENeaElW-Q6auidAsDreSbr8ZFJ6feV7sLZfHEqsaWDEvxzyQ",
+      "imageUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "man portrait"
     },
     {
@@ -81,55 +99,55 @@
     {
       "id": "about-hero",
       "description": "Cute orange kitten",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBNPUJjGjqXUPRlIe7Tjle1qNnhHvRN_PXEI8LpLrnAUXASN0VmFsqOo6wsKIPSgmYq2sUuvydXzhycG9qIYTXS8TqBgoAfZw1206RM77FWjp_BgQ1EvYa3qZ6_ykhmzv6FbhdIJ_fudjivdJiXh7khinIpbIYV2QvgrFt5KkzT6nvR1mnn134msuXzmcwbyO80JKVPudK8ZCegl7idkjKFlVaRzrIzMWMCEVb9vVvqNfOWOgD0Yidj_P0N5e_aU1ag089njccd6A",
+      "imageUrl": "https://images.unsplash.com/photo-1615789591457-74a63395c990?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "orange kitten"
     },
     {
       "id": "about-mission",
       "description": "Rescued cat being cared for",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAs851QFEx1fQ-5JJf3hB5vj93o1AnKpQtQ7GJeXHvdXTmZEhsoTL9vJE9EdXgeONjyGap7KiYEOAn1PSrnu1FcXpqavki5xKjGKi2SGELDVC1OGQbG9zFMxgnzWtKwCzJAnOkCpmo4p1DHojNNyxVmRWU_2VzaDgNStoOJygv0mTZdINw67ts4npOu9T1D5RjdwjRXrL7UpPFByb8ohYcvN42I4hy1yI0TppHCObuEGIqbRBH-tk7TIVyEzw9Vgzm2lg84dQXIgA",
+      "imageUrl": "https://images.unsplash.com/photo-1574158622682-e40e69881006?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "rescued cat"
     },
     {
       "id": "support-hero",
       "description": "Heartwarming photo of a kitten being gently petted",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAUV7dayfAnXzRTGLdLcX-9q_dgp5pHUCdCvflFuP7N_O1-nw844WPMZ3fmAta1TINULlOyU1iF210RmqIoVYPO4cvW-Oe0YfOu-PFvlL03Umqxxg0YkV9UuXKHqF0GNOHC6hUBj0vmvL8R1ByqCke0-y73GaZ1FHsoFo1CNDfW8A0oPEq84W4dn1qW2xRoCKBamwCRZDpHHH_YHXnjxz9ZwF2OPUCRfHYmxgJdW_kgXmasW8A6s544vx_EahukGof8fUpENDF5QA",
+      "imageUrl": "https://images.unsplash.com/photo-1532386236358-a33d8a9434e3?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "kitten petted"
     },
     {
       "id": "luna-adopt",
       "description": "Un gato negro con ojos brillantes mirando a la cámara",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDBjQ9nvGAkCUphKYWKuHOKrz2io8xJZYXL_op-KmHOCeu21r3_xJe0s0lWI2v1XvD_QqJTItKhXH9KDM7ReHwWFXBojYeZ4XuCzK4KtxKy-X694H_HWTT16hULWtOwPG_rdDhN3Bis-n_Yq0rWNByQZ-mu9ROZTwAX3IiEYpx0JDquy6C7Rb9tbb3KY18awiMVurgvU_GjY-CL9iZ38hw87AfLvzQEDSpE0RC34QUq_GFqbiLgI-a14PflHZ6-oL5q3Ym3FKkNuA",
+      "imageUrl": "https://images.unsplash.com/photo-1516280030429-27679b3dc9cf?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "black cat"
     },
     {
       "id": "simba-adopt",
       "description": "Un gato atigrado naranja bostezando cómodamente",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDUynYqs11quNlilq7TCUTruG75pLNPq3ZRLQWqS15Xezzi_HL0mjOs-qRw3uZNjJXqvpeRDAkv1y-jfUcYBWtOhxE9Ic_4iVh9uyiQqryEflkwbovxdJoEwqnEcoK1XvEJ-ZT3nSVnvJZv-02vhC5i6rHA9LPSy9QmMGxceaYPAQZrV6leZgtaB79baNOcXTvywGhw4Y8JQ1Luin0hLTO8Z8UkMdthxQSRYEzStNLX5ihTihw4BePQa17WI-pXjhKtLDwxOVVoYw",
+      "imageUrl": "https://images.unsplash.com/photo-1595433302390-38f1b249a562?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "orange cat"
     },
     {
       "id": "mochi-adopt",
       "description": "Un gato gris de pelo largo con ojos azules",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAxdz79perzsxRcHy8MIbXPbWYxLqsRZ1T9FW1pArG9muo9PeO5Bzi6pHBos2jv69GkXqvNogmkZG3-OCi8YnWOpNdJHx5-8cQcx7G3MBtubpXfh0IhNTfzX-WiI47DZTigj9XUs7sZgEI66SP5LRAWF9J2RsY3zTFDiyL5yko0qlnwEhS7Xs70PVxW9Xd1UyDe_OICXjVwu8xVF65FGVPX0nJU-vzqpc-665gvdInw32CWnVBVVaOTcpKEscgevw7-FlVzEKGKDw",
+      "imageUrl": "https://images.unsplash.com/photo-1571570899335-b6d3c81d34e6?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "gray cat"
     },
     {
       "id": "felix-adopt",
       "description": "Un gato blanco y negro sentado elegantemente",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD1kxT9w3_AMQz0SGB8yj0-KvVE1oP05EGGxO-CykR5MggjcfiGl4XIR24QgvW0her7tdmQcExWg47HPmUpc9sfgyNxr8F6TWAIXmaZkPALNffIIH6Dfe0_hQ1GkMIPWx5P0OYd8Za9vL15GfhtR-rlCl4IgcVHy9veeIzfaxb3mouXIMMOiA-zwdIbtu_KtLzmDkn0RQl2Dj54viJFzO4m7jDBIm_4d0sOZofIvWud4hY-LJkeD4h6ZvnDPvY92aG2052xAQLA_g",
+      "imageUrl": "https://images.unsplash.com/photo-1568231972620-c1d4a974d75b?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "black white cat"
     },
     {
       "id": "pipa-adopt",
       "description": "Un gatito calicó jugando con una cuerda",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBHIXafCWEvSDuorZCAHnQTltoo-SQiBs-Ago_oQKfTO0pDMKttbPHP6XEtQtQKdNnCBHMliiZUrZ2N4ieSGqcz20KCFcxEN-YAnBhWI-d7paiQNd4tpmZ5FkJiYhyGgd47FqutvEfizucoUV5iwBAytFwncyp2_9yhqUG-QURdUNDwkEa9H4Uw3XMKagVn_mGnj1E3wp6wofEorA89xNRVZRSiHIJkyXtv8nDfrXxw4T7WzSRQ9b5QNYkOeIl4-_qIOArpz8EFhQ",
+      "imageUrl": "https://images.unsplash.com/photo-1599839958742-887e59178b54?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "calico kitten playing"
     },
     {
       "id": "oliver-adopt",
       "description": "Gato siamés sentado frente a una ventana",
-      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD-D1AR61GHsWtvq1og4RmDXR487XknYnhRJhgZrzB5uptCGUAptYcdRyoa6MT9bv4G-c9uY4a-NZxZXrfptDpUUaCItnfc-2RmKPLHUHIctbL2VheBd-4uULK-XNAq6VLEb-blZfutXih65Je31swJ4GVvqsWKFS_cjQQCjRJbwHyzNVdeFl2z77SxAmRgnMz0FzfdAPH_LewwRWxlJGEcOI7hNi0nhVolKIYhl9L--drWk3p-0Eoz-sJU7LBjavmDvF-C9YFvQA",
+      "imageUrl": "https://images.unsplash.com/photo-1617471350654-38a41635839a?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "siamese cat window"
     }
   ]

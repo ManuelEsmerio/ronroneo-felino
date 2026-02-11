@@ -17,9 +17,9 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['Plus Jakarta Sans', 'sans-serif'],
-        headline: ['Plus Jakarta Sans', 'sans-serif'],
-        display: ['Plus Jakarta Sans', 'sans-serif'],
+        body: ['Manrope', 'sans-serif'],
+        headline: ['Manrope', 'sans-serif'],
+        display: ['Manrope', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
@@ -65,6 +65,8 @@ export default {
         },
         'background-light': '#f6f8f7',
         'background-dark': '#102219',
+        'accent-beige': '#FDF8F2',
+        'accent-pink': '#FFF0F3'
       },
       borderRadius: {
         xl: "3rem",
@@ -97,5 +99,5 @@ export default {
       },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [require('tailwindcss-animate'), require('@tailwindcss/typography')],
 } satisfies Config;
