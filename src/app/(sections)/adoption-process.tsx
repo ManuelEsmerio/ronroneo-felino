@@ -1,5 +1,7 @@
+'use client';
 import { Button } from '@/components/ui/button';
 import { adoptionSidebarSteps } from '@/lib/data';
+import Link from 'next/link';
 
 export default function AdoptionProcess() {
   return (
@@ -28,10 +30,11 @@ export default function AdoptionProcess() {
       <div className="mt-12 bg-white dark:bg-slate-900 p-6 rounded-xl border border-primary/10 text-center">
         <p className="text-sm font-medium text-slate-500 mb-4">¿Tienes dudas?</p>
         <Button
+          asChild
           variant="outline"
           className="w-full border-2 border-primary text-emerald-800 dark:text-primary font-bold py-3 h-auto rounded-full hover:bg-primary hover:text-white transition-all"
         >
-          Leer FAQs
+          <Link href="/faq">Leer FAQs</Link>
         </Button>
       </div>
     </div>

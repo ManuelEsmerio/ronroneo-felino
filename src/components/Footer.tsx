@@ -57,9 +57,9 @@ export default function Footer() {
             <div className="pt-8 border-t border-slate-100 dark:border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-medium uppercase tracking-widest">
                 <span>© {new Date().getFullYear()} Ronroneo Felino AC. Todos los derechos reservados.</span>
                 <div className="flex gap-6">
-                    <Link href="#" className="hover:text-primary">Privacidad</Link>
-                    <Link href="#" className="hover:text-primary">Términos</Link>
-                    <Link href="#" className="hover:text-primary">Cookies</Link>
+                    <Link href="/privacy" className="hover:text-primary">Privacidad</Link>
+                    <Link href="/terms" className="hover:text-primary">Términos</Link>
+                    <Link href="/cookies" className="hover:text-primary">Cookies</Link>
                 </div>
             </div>
         </div>
