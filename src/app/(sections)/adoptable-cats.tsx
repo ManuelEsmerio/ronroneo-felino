@@ -34,49 +34,51 @@ export default function AdoptableCats() {
 
   return (
     <>
-      <div className="bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 mb-10 flex flex-wrap gap-4 items-center">
-        <div className="flex-1 min-w-[200px] relative">
+      <div className="bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 mb-10 flex flex-col lg:flex-row gap-4 items-stretch">
+        <div className="flex-1 relative">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 h-5 w-5" />
           <Input
-            className="w-full pl-12 pr-4 py-3 bg-background-light dark:bg-slate-800 border-none rounded-full focus:ring-2 focus:ring-primary/50 transition-all outline-none h-auto"
+            className="w-full h-full pl-12 pr-4 py-3 bg-background-light dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary/50 transition-all outline-none"
             placeholder="Buscar por nombre..."
             type="text"
           />
         </div>
-        <div className="flex flex-wrap gap-3">
-          <Select>
-            <SelectTrigger className="bg-background-light dark:bg-slate-800 border-none rounded-full py-3 px-6 focus:ring-2 focus:ring-primary/50 font-medium text-slate-600 dark:text-slate-300 outline-none cursor-pointer h-auto">
-              <SelectValue placeholder="Edad" />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="cachorro">Cachorro</SelectItem>
-              <SelectItem value="joven">Joven</SelectItem>
-              <SelectItem value="adulto">Adulto</SelectItem>
-            </SelectContent>
-          </Select>
-          <Select>
-            <SelectTrigger className="bg-background-light dark:bg-slate-800 border-none rounded-full py-3 px-6 focus:ring-2 focus:ring-primary/50 font-medium text-slate-600 dark:text-slate-300 outline-none cursor-pointer h-auto">
-              <SelectValue placeholder="Sexo" />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="macho">Macho</SelectItem>
-              <SelectItem value="hembra">Hembra</SelectItem>
-            </SelectContent>
-          </Select>
-          <Select>
-            <SelectTrigger className="bg-background-light dark:bg-slate-800 border-none rounded-full py-3 px-6 focus:ring-2 focus:ring-primary/50 font-medium text-slate-600 dark:text-slate-300 outline-none cursor-pointer h-auto">
-              <SelectValue placeholder="Energía" />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="baja">Baja</SelectItem>
-              <SelectItem value="media">Media</SelectItem>
-              <SelectItem value="alta">Alta</SelectItem>
-            </SelectContent>
-          </Select>
+        <div className="flex-1 flex flex-col sm:flex-row gap-4 items-stretch">
+            <div className="flex-1 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <Select>
+                <SelectTrigger className="w-full bg-background-light dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary/50 font-medium text-slate-600 dark:text-slate-300 outline-none cursor-pointer">
+                  <SelectValue placeholder="Edad" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="cachorro">Cachorro</SelectItem>
+                  <SelectItem value="joven">Joven</SelectItem>
+                  <SelectItem value="adulto">Adulto</SelectItem>
+                </SelectContent>
+              </Select>
+              <Select>
+                <SelectTrigger className="w-full bg-background-light dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary/50 font-medium text-slate-600 dark:text-slate-300 outline-none cursor-pointer">
+                  <SelectValue placeholder="Sexo" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="macho">Macho</SelectItem>
+                  <SelectItem value="hembra">Hembra</SelectItem>
+                </SelectContent>
+              </Select>
+              <Select>
+                <SelectTrigger className="w-full bg-background-light dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary/50 font-medium text-slate-600 dark:text-slate-300 outline-none cursor-pointer">
+                  <SelectValue placeholder="Energía" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="baja">Baja</SelectItem>
+                  <SelectItem value="media">Media</SelectItem>
+                  <SelectItem value="alta">Alta</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+            <Button className="bg-primary/20 text-emerald-800 dark:text-primary font-bold px-6 rounded-lg hover:bg-primary hover:text-white transition-all">
+              Aplicar Filtros
+            </Button>
         </div>
-        <Button className="bg-primary/20 text-emerald-800 dark:text-primary font-bold px-6 py-3 rounded-full hover:bg-primary hover:text-white transition-all h-auto">
-          Aplicar Filtros
-        </Button>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
