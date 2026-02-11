@@ -14,11 +14,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import {
-  ChevronLeft,
-  ChevronRight,
-  Search,
-} from 'lucide-react';
+import { ChevronLeft, ChevronRight, Search } from 'lucide-react';
 
 export default function AdoptableCats() {
   const [selectedCat, setSelectedCat] = useState<Cat | null>(null);
@@ -38,16 +34,16 @@ export default function AdoptableCats() {
 
   return (
     <>
-      <div className="bg-white dark:bg-slate-900 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 mb-10 flex flex-wrap gap-4 items-center">
-        <div className="flex-1 min-w-[200px] relative">
+      <div className="bg-white dark:bg-slate-900 p-6 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800 mb-10 flex flex-col md:flex-row gap-6">
+        <div className="flex-1 relative">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 h-5 w-5" />
           <Input
-            className="w-full pl-12 pr-4 py-3 bg-background-light dark:bg-slate-800 border-none rounded-full focus:ring-2 focus:ring-primary/50 transition-all outline-none h-auto"
+            className="w-full pl-12 pr-4 py-3 bg-background-light dark:bg-slate-800 border-none rounded-full focus:ring-2 focus:ring-primary/50 transition-all outline-none h-full"
             placeholder="Buscar por nombre..."
             type="text"
           />
         </div>
-        <div className="flex flex-wrap gap-3">
+        <div className="flex-[2] grid grid-cols-2 gap-4">
           <Select>
             <SelectTrigger className="bg-background-light dark:bg-slate-800 border-none rounded-full py-3 px-6 focus:ring-2 focus:ring-primary/50 font-medium text-slate-600 dark:text-slate-300 outline-none cursor-pointer h-auto">
               <SelectValue placeholder="Edad" />
@@ -77,10 +73,10 @@ export default function AdoptableCats() {
               <SelectItem value="alta">Alta</SelectItem>
             </SelectContent>
           </Select>
+          <Button className="bg-primary/20 text-emerald-800 dark:text-primary font-bold px-6 py-3 rounded-full hover:bg-primary hover:text-white transition-all h-auto">
+            Aplicar Filtros
+          </Button>
         </div>
-        <Button className="bg-primary/20 text-emerald-800 dark:text-primary font-bold px-6 py-3 rounded-full hover:bg-primary hover:text-white transition-all h-auto">
-          Aplicar Filtros
-        </Button>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
@@ -95,27 +91,65 @@ export default function AdoptableCats() {
 
       <div className="mt-12 flex flex-col items-center">
         <p className="text-sm font-medium text-slate-500 dark:text-slate-400 mb-6">
-          Mostrando <span className="text-slate-900 dark:text-white font-bold">6</span> de <span className="text-slate-900 dark:text-white font-bold">48</span> gatitos
+          Mostrando{' '}
+          <span className="text-slate-900 dark:text-white font-bold">6</span> de{' '}
+          <span className="text-slate-900 dark:text-white font-bold">48</span>{' '}
+          gatitos
         </p>
         <nav className="flex items-center gap-2">
-          <Button variant="ghost" className="flex items-center gap-1 px-4 py-2 rounded-full font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all">
+          <Button
+            variant="ghost"
+            className="flex items-center gap-1 px-4 py-2 rounded-full font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all"
+          >
             <ChevronLeft className="h-4 w-4" />
             Anterior
           </Button>
           <div className="flex items-center gap-1 mx-4">
-            <Button size="icon" className="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-slate-900 font-bold shadow-lg shadow-primary/30">1</Button>
-            <Button size="icon" variant="ghost" className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium transition-all">2</Button>
-            <Button size="icon" variant="ghost" className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium transition-all">3</Button>
-            <span className="w-10 h-10 flex items-center justify-center text-slate-400">...</span>
-            <Button size="icon" variant="ghost" className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium transition-all">8</Button>
+            <Button
+              size="icon"
+              className="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-slate-900 font-bold shadow-lg shadow-primary/30"
+            >
+              1
+            </Button>
+            <Button
+              size="icon"
+              variant="ghost"
+              className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium transition-all"
+            >
+              2
+            </Button>
+            <Button
+              size="icon"
+              variant="ghost"
+              className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium transition-all"
+            >
+              3
+            </Button>
+            <span className="w-10 h-10 flex items-center justify-center text-slate-400">
+              ...
+            </span>
+            <Button
+              size="icon"
+              variant="ghost"
+              className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium transition-all"
+            >
+              8
+            </Button>
           </div>
-          <Button variant="ghost" className="flex items-center gap-1 px-4 py-2 rounded-full font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all">
+          <Button
+            variant="ghost"
+            className="flex items-center gap-1 px-4 py-2 rounded-full font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all"
+          >
             Siguiente
             <ChevronRight className="h-4 w-4" />
           </Button>
         </nav>
       </div>
-      <CatModal cat={selectedCat} isOpen={isModalOpen} onClose={handleCloseModal} />
+      <CatModal
+        cat={selectedCat}
+        isOpen={isModalOpen}
+        onClose={handleCloseModal}
+      />
     </>
   );
 }

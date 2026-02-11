@@ -75,7 +75,7 @@ export default function CatModal({ cat, isOpen, onClose }: CatModalProps) {
                                 <DialogDescription as="div">
                                     <div className="flex flex-wrap gap-2 mb-4">
                                         <Badge variant="secondary">{cat.age}</Badge>
-                                        <Badge variant={cat.status.startsWith('Esterilizado') ? 'default' : 'outline'} className={cat.status.startsWith('Esterilizado') ? 'bg-primary/80 text-primary-foreground' : ''}>
+                                        <Badge variant={cat.status?.startsWith('Esterilizado') ? 'default' : 'outline'} className={cat.status?.startsWith('Esterilizado') ? 'bg-primary/80 text-primary-foreground' : ''}>
                                             {cat.status}
                                         </Badge>
                                     </div>
